@@ -1,0 +1,25 @@
+name: Store su Vercel
+on:
+  push:
+    branches: [main]
+    paths: ['*/negozio.json', 'strumenti/vercel-sync.mjs']
+  workflow_dispatch:
+    inputs:
+      ridistribuisci:
+        description: "Store da ridistribuire (es. ricciolina, oppure tutti). Vuoto = solo allinea"
+        required: false
+        default: ""
+concurrency: { group: vercel, cancel-in-progress: false }
+jobs:
+  allinea:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node strumenti/vercel-sync.mjs
+        env:
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_TEAM: ${{ secrets.VERCEL_TEAM }}
+          REPO_ID: ${{ github.event.repository.id }}
+          RIDISTRIBUISCI: ${{ github.event.inputs.ridistribuisci }}
