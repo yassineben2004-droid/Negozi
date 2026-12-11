@@ -1,0 +1,10 @@
+{
+  "name": "ricciolina",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ricciolina - store Italia (Cuffia Asciugacapelli) con checkout Stripe integrato",
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "stripe": "^17.0.0"
+  }
+}

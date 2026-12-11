@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termini di vendita — {{NOME}}</title>
+<link rel="icon" href="img/logo.svg">
+<style>
+:root{--notte:#000000;--sabbia:#fbf7f1;--squalo:#2f5fa8;--testo:#17243a;--grigio:#5e6b80;--linea:#e7dfd2;--corallo:{{ACCENTO}};--font:'Helvetica Neue',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--sabbia);color:var(--testo);line-height:1.65;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#fff;border-bottom:1px solid #ece3da}
+header img{height:34px;width:auto}
+header a.torna{font-size:13px;color:#6f625b;text-decoration:none;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:30px;letter-spacing:-.8px;line-height:1.15;margin-bottom:8px;color:var(--notte)}
+.agg{font-size:13px;color:var(--grigio);margin-bottom:30px}
+h2{font-size:18px;margin:32px 0 10px;letter-spacing:-.3px;color:var(--notte)}
+p,li{color:var(--grigio);font-size:15.5px}
+p{margin-bottom:12px}
+ul,ol{margin:0 0 14px 20px}
+li{margin-bottom:6px}
+strong{color:var(--testo)}
+a{color:var(--squalo)}
+.box{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px 20px;margin:16px 0}
+.box p:last-child{margin-bottom:0}
+.cta{display:inline-block;background:var(--corallo);color:#fff;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:12px;margin:8px 0 6px}
+footer{background:var(--notte);padding:26px 18px 40px;text-align:center;font-size:13px;color:#aebbd0}
+footer a{color:#dfe7f3;margin:0 8px;display:inline-block;margin-bottom:8px}
+</style>
+</head>
+<body>
+<header><a href="index.html"><img src="img/logo.svg" alt="{{NOME}}" style="height:34px"></a><a class="torna" href="index.html">← Torna al negozio</a></header>
+<main>
+<h1>Termini e condizioni di vendita</h1>
+<p class="agg">Ultimo aggiornamento: 24 novembre 2026</p>
+
+<p>Queste condizioni regolano gli acquisti fatti su questo sito. Le abbiamo scritte in modo semplice: se qualcosa non è chiaro, scrivici a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a>. Leggile insieme alle pagine <a href="shipping.html">Spedizioni e resi</a> e <a href="privacy.html">Privacy e cookie</a>.</p>
+
+<h2>1. Chi vende</h2>
+<p>Il venditore è {{NOME}}, contattabile in qualsiasi momento all'indirizzo email <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a>.</p>
+
+<h2>2. A chi si applicano</h2>
+<p>Le condizioni valgono per gli acquisti fatti da consumatori, cioè persone che comprano per uso personale e non per la propria attività. Ai consumatori si applicano in ogni caso le tutele del Codice del Consumo (D.Lgs. 206/2005), che queste condizioni non limitano in alcun modo.</p>
+
+<h2>3. Prodotti</h2>
+<p>Descriviamo i prodotti nel modo più fedele possibile. Le foto sono illustrative e i colori possono variare leggermente a seconda dello schermo. {{CONFEZIONE}}</p>
+
+<h2>4. Prezzi</h2>
+<ul>
+<li>I prezzi sono in euro e comprendono l'IVA.</li>
+<li>La spedizione in Italia è gratuita.</li>
+<li>Gli sconti bundle (2 pezzi -15%, 3 o più -23%) si applicano da soli nel carrello. Il prezzo finale è sempre mostrato nel riepilogo prima del pagamento.</li>
+</ul>
+
+<h2>5. Come si conclude l'ordine</h2>
+<p>Il contratto si conclude quando il pagamento va a buon fine. Subito dopo ricevi un'email di conferma con il numero d'ordine e il riepilogo di quello che hai acquistato. Conserva quell'email: è la prova del tuo acquisto. Prima di pagare puoi sempre controllare e correggere quantità e dati di spedizione.</p>
+<p>Possiamo annullare e rimborsare per intero un ordine in caso di evidente errore di prezzo, sospetta frode o prodotto non più disponibile.</p>
+
+<h2>6. Pagamento</h2>
+<p>Accettiamo carte di credito e di debito e, dove disponibili, Apple Pay, Google Pay e gli altri metodi mostrati al checkout. I pagamenti sono gestiti da Stripe: i dati della tua carta vanno direttamente a Stripe, noi non li vediamo e non li conserviamo.</p>
+
+<h2>7. Spedizione e consegna</h2>
+<p>Spediamo in tutta Italia. Tempi, tracciamento e cosa fare se il pacco non arriva sono spiegati nella pagina <a href="shipping.html">Spedizioni e resi</a>.</p>
+
+<h2>8. Diritto di recesso</h2>
+<p>Il consumatore può recedere entro 14 giorni dalla consegna, senza dover dare spiegazioni. Le spese di restituzione sono a carico del cliente e il rimborso avviene dopo il ricevimento del prodotto, ridotto in caso di uso oltre la semplice prova. Procedura completa nella pagina <a href="shipping.html#returns">Spedizioni e resi</a>.</p>
+
+<h2>9. Garanzia legale</h2>
+<p>Tutti i prodotti sono coperti dalla garanzia legale di conformità prevista dal Codice del Consumo (artt. 128 e seguenti) per 24 mesi dalla consegna. Se il prodotto ha un difetto o non corrisponde a quanto descritto, scrivici con una foto o un breve video: a scelta tua, e se possibile, lo sostituiamo o lo ripariamo senza spese; se non è possibile, ti rimborsiamo.</p>
+
+<h2>10. Responsabilità</h2>
+<p>Nei limiti consentiti dalla legge, non rispondiamo dei danni causati da un uso improprio dei prodotti o dal mancato rispetto delle istruzioni incluse. Niente in queste condizioni limita i diritti che ti spettano per legge come consumatore.</p>
+
+<h2>11. Reclami</h2>
+<p>Per qualsiasi reclamo scrivici a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a>: rispondiamo il prima possibile, di solito entro 1-2 giorni lavorativi, e cerchiamo sempre una soluzione amichevole.</p>
+
+<h2>12. Legge applicabile</h2>
+<p>Il contratto è regolato dalla legge italiana. Per le controversie con un consumatore è competente il giudice del luogo in cui il consumatore risiede.</p>
+
+<h2>13. Modifiche</h2>
+<p>Possiamo aggiornare queste condizioni di tanto in tanto. A ogni ordine si applica la versione pubblicata sul sito al momento dell'acquisto.</p>
+
+</main>
+<footer>
+  <a href="terms.html">Termini di vendita</a>
+  <a href="privacy.html">Privacy e cookie</a>
+  <a href="shipping.html">Spedizioni e resi</a>
+  <a href="contact.html">Contatti</a>
+  <div>{{NOME}} · info@{{DOMINIO}}</div>
+</footer>
+<script defer src="https://pijamamania.it/ct.js" data-store="{{SLUG}}"></script>
+</body>
+</html>

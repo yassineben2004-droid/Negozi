@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spedizioni e resi — {{NOME}}</title>
+<link rel="icon" href="img/logo.svg">
+<style>
+:root{--notte:#000000;--sabbia:#fbf7f1;--squalo:#2f5fa8;--testo:#17243a;--grigio:#5e6b80;--linea:#e7dfd2;--corallo:{{ACCENTO}};--font:'Helvetica Neue',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--sabbia);color:var(--testo);line-height:1.65;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#fff;border-bottom:1px solid #ece3da}
+header img{height:34px;width:auto}
+header a.torna{font-size:13px;color:#6f625b;text-decoration:none;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:30px;letter-spacing:-.8px;line-height:1.15;margin-bottom:8px;color:var(--notte)}
+.agg{font-size:13px;color:var(--grigio);margin-bottom:30px}
+h2{font-size:18px;margin:32px 0 10px;letter-spacing:-.3px;color:var(--notte)}
+p,li{color:var(--grigio);font-size:15.5px}
+p{margin-bottom:12px}
+ul,ol{margin:0 0 14px 20px}
+li{margin-bottom:6px}
+strong{color:var(--testo)}
+a{color:var(--squalo)}
+.box{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px 20px;margin:16px 0}
+.box p:last-child{margin-bottom:0}
+.cta{display:inline-block;background:var(--corallo);color:#fff;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:12px;margin:8px 0 6px}
+footer{background:var(--notte);padding:26px 18px 40px;text-align:center;font-size:13px;color:#aebbd0}
+footer a{color:#dfe7f3;margin:0 8px;display:inline-block;margin-bottom:8px}
+</style>
+</head>
+<body>
+<header><a href="index.html"><img src="img/logo.svg" alt="{{NOME}}" style="height:34px"></a><a class="torna" href="index.html">← Torna al negozio</a></header>
+<main>
+<h1>Spedizioni e resi</h1>
+<p class="agg">Ultimo aggiornamento: 24 novembre 2026</p>
+
+<div class="box"><p><strong>In breve:</strong> spedizione gratuita in tutta Italia · preparazione in 1-2 giorni lavorativi · consegna in 7-12 giorni lavorativi · numero di tracciamento via email · 14 giorni per il reso.</p></div>
+
+<h2>Spedizione</h2>
+<p>Spediamo gratuitamente in tutta Italia (oltre a San Marino e Città del Vaticano). Gli ordini vengono preparati in <strong>1-2 giorni lavorativi</strong>; la consegna richiede poi <strong>7-12 giorni lavorativi</strong>. I giorni lavorativi non comprendono sabato, domenica e festivi.</p>
+<p>Appena il pacco parte ti mandiamo via email il <strong>numero di tracciamento</strong>. Nei periodi di punta (Black Friday, Natale) la consegna può richiedere qualche giorno in più: se è un regalo, ordina con un po' di anticipo.</p>
+<p>Controlla che l'indirizzo sia completo e corretto (con scala, interno o citofono se servono): se il pacco ci torna indietro per un indirizzo sbagliato o incompleto, ti contattiamo per organizzare una nuova spedizione.</p>
+<p>Se il pacco non arriva entro i tempi indicati, scrivici a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a> con il numero d'ordine: controlliamo con il corriere e troviamo una soluzione.</p>
+
+<h2 id="returns">Diritto di recesso (14 giorni)</h2>
+<p>Puoi restituire il tuo ordine <strong>entro 14 giorni dalla consegna</strong>, per qualsiasi motivo e senza dover dare spiegazioni. Per fare il reso:</p>
+<ol>
+<li>Scrivici a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a> con il numero d'ordine (inizia con {{PREFISSO}}-) e la tua intenzione di recedere.</li>
+<li>Ti rispondiamo con l'indirizzo per il reso e le istruzioni.</li>
+<li>Rispedisci il prodotto entro 14 giorni dalla tua comunicazione, integro e completo di tutte le parti. <strong>Le spese di restituzione sono a carico del cliente.</strong></li>
+</ol>
+<p>Dopo aver ricevuto e controllato il prodotto, ti rimborsiamo entro 14 giorni con lo stesso metodo di pagamento che hai usato. Se il prodotto è stato usato oltre la semplice prova, il rimborso può essere ridotto in proporzione alla diminuzione del suo valore.</p>
+
+<h2>Prodotto danneggiato, difettoso o sbagliato</h2>
+<p>Se il prodotto arriva danneggiato, non funziona o non è quello che hai ordinato, scrivici appena te ne accorgi con il numero d'ordine e una foto o un breve video. Dopo il controllo ti mandiamo un prodotto nuovo o ti rimborsiamo per intero — e in questo caso <strong>la spedizione del reso è a carico nostro</strong>. Resta sempre valida la garanzia legale di conformità di 24 mesi.</p>
+
+</main>
+<footer>
+  <a href="terms.html">Termini di vendita</a>
+  <a href="privacy.html">Privacy e cookie</a>
+  <a href="shipping.html">Spedizioni e resi</a>
+  <a href="contact.html">Contatti</a>
+  <div>{{NOME}} · info@{{DOMINIO}}</div>
+</footer>
+<script defer src="https://pijamamania.it/ct.js" data-store="{{SLUG}}"></script>
+</body>
+</html>

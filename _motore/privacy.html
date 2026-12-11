@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy e cookie — {{NOME}}</title>
+<link rel="icon" href="img/logo.svg">
+<style>
+:root{--notte:#000000;--sabbia:#fbf7f1;--squalo:#2f5fa8;--testo:#17243a;--grigio:#5e6b80;--linea:#e7dfd2;--corallo:{{ACCENTO}};--font:'Helvetica Neue',Helvetica,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--sabbia);color:var(--testo);line-height:1.65;-webkit-font-smoothing:antialiased}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;background:#fff;border-bottom:1px solid #ece3da}
+header img{height:34px;width:auto}
+header a.torna{font-size:13px;color:#6f625b;text-decoration:none;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:34px 18px 60px}
+h1{font-size:30px;letter-spacing:-.8px;line-height:1.15;margin-bottom:8px;color:var(--notte)}
+.agg{font-size:13px;color:var(--grigio);margin-bottom:30px}
+h2{font-size:18px;margin:32px 0 10px;letter-spacing:-.3px;color:var(--notte)}
+p,li{color:var(--grigio);font-size:15.5px}
+p{margin-bottom:12px}
+ul,ol{margin:0 0 14px 20px}
+li{margin-bottom:6px}
+strong{color:var(--testo)}
+a{color:var(--squalo)}
+.box{background:#fff;border:1px solid var(--linea);border-radius:14px;padding:18px 20px;margin:16px 0}
+.box p:last-child{margin-bottom:0}
+.cta{display:inline-block;background:var(--corallo);color:#fff;font-weight:800;text-decoration:none;padding:15px 24px;border-radius:12px;margin:8px 0 6px}
+footer{background:var(--notte);padding:26px 18px 40px;text-align:center;font-size:13px;color:#aebbd0}
+footer a{color:#dfe7f3;margin:0 8px;display:inline-block;margin-bottom:8px}
+</style>
+</head>
+<body>
+<header><a href="index.html"><img src="img/logo.svg" alt="{{NOME}}" style="height:34px"></a><a class="torna" href="index.html">← Torna al negozio</a></header>
+<main>
+<h1>Privacy e cookie policy</h1>
+<p class="agg">Ultimo aggiornamento: 24 novembre 2026</p>
+
+<p>Questa informativa spiega quali dati personali raccogliamo quando visiti {{NOME}} o compri da noi, perché, e quali sono i tuoi diritti secondo il Regolamento UE 2016/679 (GDPR).</p>
+
+<h2>Titolare del trattamento</h2>
+<p>Il titolare del trattamento è {{NOME}}, contattabile a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a>.</p>
+
+<h2>Quali dati raccogliamo</h2>
+<ul>
+<li><strong>Dati dell'ordine:</strong> nome, email, telefono e indirizzo di spedizione che inserisci al checkout.</li>
+<li><strong>Dati di pagamento:</strong> gestiti direttamente da Stripe. Non vediamo e non conserviamo il numero completo della tua carta.</li>
+<li><strong>Statistiche di visita:</strong> dati anonimi e aggregati tramite Vercel Web Analytics, che non usa cookie.</li>
+</ul>
+
+<h2>Perché li usiamo</h2>
+<ul>
+<li>Per gestire, spedire e assisterti sul tuo ordine e mandarti le email di conferma e di tracciamento (esecuzione del contratto).</li>
+<li>Per rispettare gli obblighi di legge e fiscali e prevenire le frodi (obbligo di legge e legittimo interesse).</li>
+</ul>
+<p>Non vendiamo i tuoi dati e non ti mandiamo email promozionali se non sei tu a chiedercelo.</p>
+
+<h2>Con chi li condividiamo</h2>
+<p>Solo con i fornitori che ci servono per far funzionare il negozio: Stripe (pagamenti), i nostri fornitori e corrieri (per consegnarti l'ordine), Google (posta elettronica) e Vercel (hosting del sito). Alcuni di questi fornitori possono trattare i dati anche fuori dall'Unione Europea, con le garanzie previste dal GDPR.</p>
+
+<h2>Per quanto tempo li conserviamo</h2>
+<p>I dati degli ordini vengono conservati per il tempo richiesto dalle norme fiscali e contabili (di regola 10 anni), poi cancellati.</p>
+
+<h2>Cookie</h2>
+<p>Questo sito non usa cookie pubblicitari o di profilazione. Il carrello viene salvato nella memoria del tuo browser (localStorage) per non perderlo tra una pagina e l'altra; Stripe può usare cookie tecnici necessari per elaborare i pagamenti in sicurezza e prevenire le frodi.</p>
+
+<h2>I tuoi diritti</h2>
+<p>Puoi chiederci in qualsiasi momento di accedere ai tuoi dati, correggerli, cancellarli, riceverne una copia, limitarne il trattamento o opporti, scrivendo a <a href="mailto:info@{{DOMINIO}}">info@{{DOMINIO}}</a>. Hai anche il diritto di presentare reclamo al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it" target="_blank" rel="noopener">garanteprivacy.it</a>).</p>
+
+</main>
+<footer>
+  <a href="terms.html">Termini di vendita</a>
+  <a href="privacy.html">Privacy e cookie</a>
+  <a href="shipping.html">Spedizioni e resi</a>
+  <a href="contact.html">Contatti</a>
+  <div>{{NOME}} · info@{{DOMINIO}}</div>
+</footer>
+<script defer src="https://pijamamania.it/ct.js" data-store="{{SLUG}}"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+{
+  "slug": "ricciolina",
+  "nome": "Ricciolina",
+  "dominio": "ricciolina.it",
+  "prefisso": "RC",
+  "accento": "#c2457a",
+  "sconti": {
+    "2": 15,
+    "3": 20
+  },
+  "unita_plurale": "cuffie",
+  "nav": "La cuffia",
+  "prodotto_breve": "Cuffia Asciugacapelli",
+  "emoji": "💆‍♀️",
+  "confezione": "La confezione contiene la cuffia asciugacapelli con tubo flessibile e custodia: il phon e gli altri oggetti mostrati nelle foto non sono inclusi. Usa il phon a temperatura media o bassa e non lasciarlo acceso senza controllarlo.",
+  "home": {
+    "meta": "La cuffia che si collega al phon e ti asciuga i capelli a mani libere.",
+    "h1": "La piega del parrucchiere, sul divano.",
+    "sub": "La cuffia che si collega al phon e ti asciuga i capelli a mani libere.",
+    "alt": "Ragazza che asciuga i ricci con la cuffia Ricciolina",
+    "perche_titolo": "Solo capelli",
+    "perche_testo": "Facciamo una cosa sola: rendere la piega a casa più facile."
+  },
+  "ordine": [
+    "cuffia"
+  ],
+  "prodotti": {
+    "cuffia": {
+      "nome": "Cuffia Asciugacapelli Ricciolina",
+      "breve": "Cuffia Asciugacapelli",
+      "pagina": "cuffia-asciugacapelli.html",
+      "prezzo": 2490,
+      "emoji": "💆‍♀️",
+      "accento": "#c2457a",
+      "unita": [
+        "cuffia",
+        "cuffie"
+      ],
+      "sotto": [
+        "Per te",
+        "Una per te, una da regalare",
+        "Per te, tua sorella e tua mamma"
+      ],
+      "foto": [
+        "img/rc-1.jpg",
+        "img/rc-2.jpg",
+        "img/rc-3.jpg",
+        "img/rc-4.jpg",
+        "img/rc-5.jpg",
+        "img/rc-6.jpg",
+        "img/rc-7.jpg",
+        "img/rc-8.jpg"
+      ],
+      "opzioni": []
+    }
+  },
+  "testi": {
+    "cuffia": {
+      "titolo": "Cuffia Asciugacapelli a mani libere — Ricciolina",
+      "meta": "La cuffia morbida che si collega al tuo phon e ti asciuga i capelli a mani libere, come sotto il casco del parrucchiere. Interno in raso, extra large, si piega in borsa. Spedizione gratuita in Italia.",
+      "badge": "LA PIEGA DEL PARRUCCHIERE, SUL DIVANO 💆‍♀️",
+      "sub": "È una cuffia morbida da indossare come un casco: colleghi il tubo al tuo phon (va bene quasi ogni asciugacapelli a mano) e l'aria calda si distribuisce su tutta la testa, mentre tu hai le mani libere. L'interno in raso è delicato sui capelli, la fascia regolabile si adatta a ogni testa ed è extra large, così ci stanno anche capelli lunghi, ricci voluminosi e bigodini. Si piega e sta nella sua custodia.",
+      "chips": [
+        "💆‍♀️ Asciughi i capelli a mani libere, come dal parrucchiere",
+        "🎀 Interno in raso, delicato su ricci e capelli trattati",
+        "📏 Extra large: ci stanno capelli lunghi, ricci e bigodini",
+        "👜 Si piega nella custodia: perfetta anche in viaggio"
+      ],
+      "blocchi": [
+        [
+          "img/rc-3.jpg",
+          "",
+          "Braccia stanche e mezz'ora di phon?",
+          "Asciugare i capelli lunghi o ricci tenendo il phon in mano è una fatica: braccia che fanno male, ciocche che si gonfiano e quel crespo che arriva proprio quando hai finito."
+        ],
+        [
+          "img/rc-1.jpg",
+          "",
+          "Ora fa tutto la cuffia",
+          "Infili la cuffia, colleghi il tubo al phon e lo appoggi. L'aria calda gira intorno a tutta la testa in modo uniforme, come sotto il casco del parrucchiere."
+        ],
+        [
+          "img/rc-5.jpg",
+          "",
+          "Mani libere, finalmente",
+          "Intanto scorri il telefono, ti trucchi, lavori al pc o guardi una serie. I tuoi ricci si asciugano senza che tu li tocchi e li stropicci."
+        ],
+        [
+          "img/rc-4.jpg",
+          "",
+          "Perfetta anche per impacchi e bigodini",
+          "Con un impacco o una maschera sotto la cuffia il calore resta tutto sui capelli. E con i bigodini la piega si fissa da sola mentre fai altro."
+        ]
+      ],
+      "faq": [
+        [
+          "Cosa c'è nella confezione?",
+          "Una cuffia asciugacapelli con tubo flessibile e fascia regolabile, con la sua custodia. Il phon non è incluso: si usa con il tuo."
+        ],
+        [
+          "Va bene con il mio phon?",
+          "Il collare del tubo è regolabile e si adatta alla maggior parte degli asciugacapelli a mano. Se il tuo phon ha un beccuccio molto largo o molto particolare scrivici prima di ordinare e ti diciamo se va bene."
+        ],
+        [
+          "Va bene per i capelli ricci?",
+          "Sì, è pensata soprattutto per ricci e mossi: l'aria arriva diffusa e senza spostare le ciocche, e l'interno in raso è delicato sui capelli."
+        ],
+        [
+          "Si scalda troppo?",
+          "Usa il phon a temperatura media o bassa, come faresti con un diffusore, e non lasciarlo acceso senza controllarlo. La cuffia non va usata con capelli bagnati fradici da gocciolare: tampona prima con un asciugamano."
+        ],
+        [
+          "Le foto sono del prodotto reale?",
+          "Le scene nelle foto e nei video mostrano come si usa la cuffia. Il prodotto che ricevi è quello che vedi: colori e dettagli possono variare leggermente."
+        ]
+      ]
+    }
+  }
+}
