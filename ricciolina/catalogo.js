@@ -44,7 +44,13 @@ const CATALOGO = {
       "img/rc-5.jpg",
       "img/rc-6.jpg",
       "img/rc-7.jpg",
-      "img/rc-8.jpg"
+      "img/rc-8.jpg",
+      "img/rc-9.jpg",
+      "img/rc-10.jpg",
+      "img/rc-11.jpg",
+      "img/rc-12.jpg",
+      "img/rc-13.jpg",
+      "img/rc-14.jpg"
     ],
     "opzioni": []
   }
