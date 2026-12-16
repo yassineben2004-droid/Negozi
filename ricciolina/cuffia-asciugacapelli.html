@@ -22,7 +22,11 @@
 <link rel="preload" href="fonts/lora-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="stile.css">
 <script src="meta.js"></script>
-<style>:root{--accento:#c2457a;--accento-chiaro:#f8e9ef}</style>
+<style>:root{--accento:#c2457a;--accento-chiaro:#f8e9ef}
+.hero .shot.principale{aspect-ratio:3/4;background:#f8e9ef}
+.hero .shot.principale img{object-fit:contain}
+.hero .thumbs .shot{aspect-ratio:3/4;background:#f8e9ef}
+.hero .thumbs .shot img{object-fit:contain}</style>
 <script>function pmManca(i){if(!i||i.dataset.m)return;i.dataset.m=1;i.style.display='none';var d=document.createElement('div');d.className='manca';d.innerHTML='<b>📷</b>'+(i.getAttribute('src')||'');i.parentNode.appendChild(d);}</script>
 </head>
 <body data-prodotto="cuffia">
