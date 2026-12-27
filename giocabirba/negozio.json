@@ -1,0 +1,47 @@
+{
+  "slug": "giocabirba",
+  "nome": "GiocaBirba",
+  "dominio": "",
+  "prefisso": "GB",
+  "accento": "#1DB5B0",
+  "sconti": {
+    "2": 10,
+    "3": 12
+  },
+  "unita_plurale": "volanti",
+  "nav": "I giochi",
+  "prodotto_breve": "Volante Speed Racing",
+  "emoji": "🏎️",
+  "ordine": [
+    "volante"
+  ],
+  "prodotti": {
+    "volante": {
+      "nome": "Volante Speed Racing",
+      "breve": "Volante Speed Racing",
+      "pagina": "volante-speed-racing.html",
+      "prezzo": 5490,
+      "emoji": "🏎️",
+      "accento": "#1DB5B0",
+      "unita": [
+        "volante",
+        "volanti"
+      ],
+      "sotto": [
+        "Per la tua birba",
+        "Uno a testa, niente litigi",
+        "Per fratelli, cugini e amici"
+      ],
+      "foto": [
+        "img/gb-1.jpg",
+        "img/gb-2.jpg",
+        "img/gb-3.jpg",
+        "img/gb-4.jpg",
+        "img/gb-5.jpg",
+        "img/gb-6.jpg",
+        "img/gb-7.jpg"
+      ],
+      "opzioni": []
+    }
+  }
+}

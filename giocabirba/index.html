@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GiocaBirba | Giochi per bambini lontano dagli schermi</title>
+<meta name="description" content="Giochi da toccare, girare e contendersi: scelti per tenere bambini e ragazzi lontano dagli schermi. Spedizione gratuita in tutta Italia.">
+<meta name="theme-color" content="#FFC91F">
+<link rel="canonical" href="https://giocabirba-store.vercel.app/">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GiocaBirba">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://giocabirba-store.vercel.app/">
+<meta property="og:title" content="GiocaBirba | Giochi per bambini lontano dagli schermi">
+<meta property="og:description" content="Giochi da toccare, girare e contendersi: scelti per tenere bambini e ragazzi lontano dagli schermi. Spedizione gratuita in tutta Italia.">
+<meta property="og:image" content="https://giocabirba-store.vercel.app/img/anteprima.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/titan-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+<script src="meta.js"></script>
+<script>function pmManca(i){if(!i||i.dataset.m)return;i.dataset.m=1;i.style.display='none';var d=document.createElement('div');d.className='manca';d.textContent=i.getAttribute('src')||'';i.parentNode.appendChild(d);}</script>
+</head>
+<body>
+<div class="topbar">Spedizione gratuita in tutta Italia</div>
+<header><div class="wrap testa-in"><a class="logo" href="index.html" aria-label="GiocaBirba, torna alla home"><img src="img/logo.png" alt="GiocaBirba" width="560" height="616"></a><nav><a href="index.html#giochi">I giochi</a><a href="index.html#missione">La missione</a><a href="contact.html">Contatti</a></nav></div></header>
+<main>
+<section class="apri">
+  <div class="wrap">
+    <div>
+      <h1>Spegni lo schermo, accendi la birba</h1>
+      <p>Scegliamo giochi da toccare, girare e contendersi. Quelli che fanno dimenticare il tablet sul divano.</p>
+      <a class="cta" href="#giochi">Scopri i giochi</a>
+    </div>
+    <div>
+      <div class="gioco">
+        <canvas id="pista" width="340" height="330" aria-hidden="true"></canvas>
+        <span class="tasto sx"></span><span class="tasto dx"></span>
+        <div class="posto"><svg id="ruota" viewBox="0 0 200 200" tabindex="0" role="slider" aria-label="Volante: usa le frecce sinistra e destra" aria-valuemin="-80" aria-valuemax="80" aria-valuenow="0"><circle cx="100" cy="100" r="82" fill="#1DB5B0" fill-opacity=".01" stroke="#FFC91F" stroke-width="32"/><path d="M22 96h50M128 96h50M100 128v50" stroke="#FFC91F" stroke-width="27"/><path d="M42 60a70 70 0 0 1 48-32" stroke="#FFE68A" stroke-width="8" stroke-linecap="round" fill="none"/><circle cx="100" cy="100" r="40" fill="#FFC91F"/><circle cx="100" cy="100" r="29" fill="#FF8B3D"/><path d="M84 92a18 18 0 0 1 12-9" stroke="#FFC79B" stroke-width="6" stroke-linecap="round" fill="none"/></svg></div>
+      </div>
+      <p class="gioco-msg" id="giocoMsg" aria-live="polite">Prendi il volante e gira: si gioca così.</p>
+    </div>
+  </div>
+</section>
+<div class="cordolo"></div>
+
+<section class="vetrina" id="giochi">
+  <div class="wrap">
+    <video src="img/salotto.mp4" poster="img/gb-2.jpg" muted loop playsinline preload="metadata" aria-label="Un bambino gioca con il volante Speed Racing sul tavolino del salotto"></video>
+    <div>
+      <h2>Volante Speed Racing</h2>
+      <p>Una pista che scorre dentro un cruscotto tutto suo: il bambino gira il volante, la macchina rossa si sposta e bisogna schivare le altre. Se le tocca, la pista si illumina e si riparte.</p>
+      <ul>
+        <li>La strada scorre davvero e la macchinina segue il volante</li>
+        <li>Suoni, luci e pulsanti da vero cruscotto</li>
+        <li>Quattro ventose sotto, così sta fermo sul tavolo</li>
+        <li>Dai 4 anni in su</li>
+      </ul>
+      <div class="riga-prezzo"><b>54,90 €</b><a class="cta" href="volante-speed-racing.html">Guarda il volante</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="missione" id="missione">
+  <img class="volpe" src="img/volpe.png" alt="La volpe di GiocaBirba che fa l'occhiolino" width="620" height="490">
+  <div class="wrap">
+    <h2>La nostra missione</h2>
+    <p class="lead">Gli schermi sono comodi, ma un bambino ha bisogno anche di mani occupate e di qualcuno con cui ridere. Per questo cerchiamo giochi per bambini e ragazzi che funzionano senza app, e li scegliamo guardando quattro cose.</p>
+    <div class="abilita">
+      <div><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="#FFC91F"/><circle cx="40" cy="40" r="20" fill="none" stroke="#3B2117" stroke-width="8"/><path d="M20 40h12M48 40h12M40 48v12" stroke="#3B2117" stroke-width="7"/></svg><span><h3>Mani e occhi</h3>C'è qualcosa da girare, spingere, incastrare o mirare.</span></div>
+      <div><svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" rx="22" fill="#FF8B3D"/><path d="M20 34a21 21 0 0 1 38-6M60 46a21 21 0 0 1-38 6" fill="none" stroke="#3B2117" stroke-width="8" stroke-linecap="round"/><path d="M62 14v18H44zM18 66V48h18z" fill="#3B2117"/></svg><span><h3>Il proprio turno</h3>Si aspetta, si passa, si perde e si riprova.</span></div>
+      <div><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 0l12 12 17-1-1 17 12 12-12 12 1 17-17-1-12 12-12-12-17 1 1-17L0 40l12-12-1-17 17 1z" fill="#fff"/><path d="M22 46l5-13h26l5 13v10H22z" fill="#E8322B"/><path d="M30 38h20l2 7H28z" fill="#EAF8F7"/><circle cx="30" cy="56" r="6" fill="#3B2117"/><circle cx="50" cy="56" r="6" fill="#3B2117"/></svg><span><h3>Fantasia</h3>Un tavolo diventa una pista, una scatola diventa un castello.</span></div>
+      <div><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M40 4L78 72H2z" fill="#9FE3DF" stroke="#9FE3DF" stroke-width="6" stroke-linejoin="round"/><circle cx="29" cy="50" r="9" fill="#3B2117"/><circle cx="51" cy="50" r="9" fill="#3B2117"/><path d="M16 70c0-15 26-15 26 0M38 70c0-15 26-15 26 0" fill="#3B2117"/></svg><span><h3>Insieme</h3>Ci si gioca anche con fratelli, amici, genitori e nonni.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="scene">
+  <div class="wrap">
+    <h2>Dove si gioca</h2>
+    <p>Ovunque ci sia un momento da riempire e un telefono da lasciare in tasca.</p>
+  </div>
+  <div class="nastro" tabindex="0" aria-label="Scene di gioco, scorri di lato">
+    <figure><img src="img/gb-4.jpg" alt="" loading="lazy" onerror="pmManca(this)"><figcaption>Al ristorante, tra il primo e il secondo</figcaption></figure>
+    <figure><img src="img/gb-6.jpg" alt="" loading="lazy" onerror="pmManca(this)"><figcaption>Dal nonno, che poi non lo molla più</figcaption></figure>
+    <figure><img src="img/gb-3.jpg" alt="" loading="lazy" onerror="pmManca(this)"><figcaption>In viaggio, quando mancano ancora tre ore</figcaption></figure>
+    <figure><img src="img/gb-5.jpg" alt="" loading="lazy" onerror="pmManca(this)"><figcaption>Al compleanno, appena strappata la carta</figcaption></figure>
+    <figure><img src="img/gb-8.jpg" alt="" loading="lazy" onerror="pmManca(this)"><figcaption>Di notte, quando i bambini dormono</figcaption></figure>
+  </div>
+</section>
+</main>
+
+<section class="domande">
+  <div class="wrap">
+    <h2>Domande frequenti</h2>
+    <details><summary>Come funzionano gli sconti?</summary><p>Più giochi metti nel carrello, meno paghi: 2 giochi -10%, 3 o più -12% su tutto. Si applica da solo, senza codici.</p></details>
+    <details><summary>Quanto ci vorrà per il mio pacco?</summary><p>Prepariamo l'ordine in 1-2 giorni, poi il pacco parte dal magazzino del nostro fornitore: in genere arriva tra 2 e 7 settimane dall'ordine. Ricevi il codice di tracciamento via email appena parte.</p></details>
+    <details><summary>Resi e rimborsi</summary><p>Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato il gioco. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.</p></details>
+    <details><summary>Arriveranno altri giochi?</summary><p>Sì. Partiamo dal volante e ne aggiungiamo altri poco alla volta, solo se passano le quattro prove della nostra missione. Seguici su <a href="https://www.instagram.com/giocabirba/">Instagram</a> per scoprirli.</p></details>
+  </div>
+</section>
+<footer>
+  <img class="volpe-pie" src="img/volpe.png" alt="" width="620" height="490" loading="lazy">
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="https://www.instagram.com/giocabirba/">Instagram</a>
+    <a href="terms.html">Termini di vendita</a>
+    <a href="privacy.html">Privacy e cookie</a>
+    <a href="shipping.html">Spedizioni e resi</a>
+    <a href="contact.html">Contatti</a>
+    <div class="ragione">GiocaBirba, giocabirba@yassocorporation.site<br>Prezzi in euro, IVA inclusa.</div>
+    <div class="pagamenti"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Google Pay</span></div>
+  </div>
+</footer>
+<script src="catalogo.js"></script>
+<script src="carrello.js"></script>
+<script src="gioco.js"></script>
+<script>(function(){var f=matchMedia('(prefers-reduced-motion:reduce)').matches;document.querySelectorAll('video').forEach(function(v){if(f){v.controls=true;return}new IntersectionObserver(function(e){e[0].isIntersecting?v.play().catch(function(){}):v.pause()},{threshold:.3}).observe(v)})})();</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="https://pijamamania.it/ct.js" data-store="giocabirba"></script>
+</body>
+</html>
