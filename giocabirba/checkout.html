@@ -204,8 +204,6 @@ async function chiediServer(extra){
 }
 
 async function avvia(){
-  stripe = Stripe(STRIPE_PUBLIC_KEY);
-
   // quote only: nothing is created on Stripe until the customer clicks "Pay"
   let dati;
   try {
@@ -241,6 +239,14 @@ async function avvia(){
     document.getElementById('sconto').textContent = '− ' + usd(pieno - importo);
     document.getElementById('rigaSconto').style.display = 'flex';
   }
+
+  // se il modulo di Stripe è bloccato (rete o estensioni del browser) lo diciamo, invece di restare in caricamento
+  if (typeof Stripe === 'undefined') {
+    document.querySelector('#payment-element .caricamento').textContent = 'Il modulo di pagamento non si è caricato.';
+    mostraErrore('Ricarica la pagina. Se non basta, disattiva il blocco pubblicità o prova con un altro browser.');
+    return;
+  }
+  stripe = Stripe(STRIPE_PUBLIC_KEY);
 
   // payment form styled like the site: the customer never leaves GiocaBirba
   elements = stripe.elements({
