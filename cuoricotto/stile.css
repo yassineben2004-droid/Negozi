@@ -1,0 +1,243 @@
+/* ============================================================
+   CUORICOTTO — stile di tutto il sito
+   Mondo: la pentola di smalto del logo. Corallo del fondo, rosso del
+   bordo, panna dello smalto, tovaglia a quadri da trattoria.
+   ============================================================ */
+@font-face{font-family:'Bagel Fat One';font-display:swap;src:url(fonts/bagel-fat-one-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Albert Sans';font-weight:500;font-display:swap;src:url(fonts/albert-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Albert Sans';font-weight:800;font-display:swap;src:url(fonts/albert-sans-latin-800-normal.woff2) format('woff2')}
+:root{
+  --corallo:#FF7A6B; --rosso:#C4121F; --rosso-s:#8A0A14; --vino:#4A0714;
+  --panna:#FFF3E2; --rosa:#FFE9E6; --linea:#F6CBC6; --grigio:#7A4650;
+  --tit:'Bagel Fat One','Arial Rounded MT Bold',system-ui,sans-serif;
+  --font:'Albert Sans',system-ui,-apple-system,sans-serif;
+  --quadri:linear-gradient(rgba(196,18,31,.62) 50%,transparent 50%) 0 0/44px 44px,linear-gradient(90deg,rgba(196,18,31,.62) 50%,transparent 50%) 0 0/44px 44px,#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:65px}
+body{font-family:var(--font);font-weight:500;color:var(--vino);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video,canvas{max-width:100%;display:block;height:auto}
+a{color:inherit}
+button,input,textarea{font-family:var(--font);color:inherit}
+b,strong{font-weight:800}
+:focus-visible{outline:3px solid var(--vino);outline-offset:3px;border-radius:8px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--tit);font-weight:400;line-height:1.05;text-wrap:balance}
+h1{font-size:clamp(44px,12.5vw,92px)}
+h2{font-size:clamp(34px,8vw,58px)}
+h3{font-size:clamp(26px,6vw,36px)}
+
+/* ---------- testata ---------- */
+.topbar{background:var(--vino);color:#fff;text-align:center;font-size:14px;font-weight:800;padding:6px 14px}
+header{position:sticky;top:0;z-index:20;background:var(--corallo)}
+.testa-in{display:flex;align-items:center;gap:34px;height:66px}
+.logo img{width:182px}
+header nav{display:none;gap:26px}
+header nav a{text-decoration:none;font-weight:800}
+header nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:5px}
+@media(min-width:860px){header nav{display:flex}.logo img{width:214px}}
+@media(min-width:1140px){header .cart-btn{right:calc((100vw - 1120px)/2 + 14px)}}
+
+/* ---------- bottone di smalto ---------- */
+.cta{display:inline-block;background:var(--rosso);color:#fff;border:0;border-radius:999px;padding:16px 30px;font-size:18px;font-weight:800;text-align:center;text-decoration:none;cursor:pointer;box-shadow:inset 0 3px 0 rgba(255,255,255,.35),inset 0 -5px 0 var(--rosso-s);transition:transform .12s}
+.cta:hover{background:#AE0F1B}
+.cta:active{transform:scale(.97)}
+
+/* ---------- la cucina ---------- */
+.cucina{--cal:50;position:relative;overflow:hidden;background:color-mix(in oklab,#FFA79C,#F2564A calc(var(--cal)*1%));padding:16px 0 0}
+.cucina .wrap{position:relative;z-index:2;display:grid;justify-items:center}
+.cucina h1{text-align:center}
+.cucina .sotto{text-align:center;max-width:27em;margin-top:8px;font-weight:800}
+#vapore{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.fornello{position:relative;width:min(58vw,400px);margin:18px auto 0;padding-bottom:46px}
+.fornello .pentola{position:relative;z-index:2;width:100%;transform-origin:50% 100%}
+.trema .pentola{animation:trema .16s infinite alternate}
+@keyframes trema{from{transform:rotate(-.7deg) translateY(0)}to{transform:rotate(.7deg) translateY(-3px)}}
+.fiamme{position:absolute;z-index:1;left:12%;right:12%;bottom:24px;height:46%;display:flex;justify-content:space-between;align-items:flex-end;filter:drop-shadow(0 0 16px rgba(255,190,60,.9))}
+.fiamme svg{width:19%;height:auto;overflow:visible;transform-origin:50% 100%;transform:scaleY(calc(.42 + var(--cal)*.0125)) scaleX(calc(.75 + var(--cal)*.004));transition:transform .15s}
+.fiamme svg path{transform-origin:50% 100%;animation:guizza .5s infinite alternate ease-in-out}
+.fiamme svg:nth-child(2n) path{animation-duration:.38s;animation-delay:-.2s}
+.fiamme svg:nth-child(3n) path{animation-duration:.61s}
+@keyframes guizza{from{transform:scale(1,1) skewX(-3deg)}to{transform:scale(.92,1.1) skewX(4deg)}}
+.fiamme.davanti{z-index:3;left:24%;right:24%;bottom:18px;height:16%}
+.fiamme.davanti svg{width:22%;transform:scaleY(calc(.5 + var(--cal)*.004))}
+.griglia{position:absolute;left:4%;right:4%;bottom:0;height:27px;border-radius:12px 12px 0 0;background:var(--vino);box-shadow:inset 0 6px 0 #762036}
+.piano{position:relative;z-index:4;background:var(--panna);border-top:12px solid var(--rosso);padding:14px 0 40px}
+.piano .wrap{display:grid;gap:20px;justify-items:center}
+.manopola{position:relative;width:128px;height:128px;margin:26px 74px 0}
+#gira{position:absolute;inset:0;border-radius:50%;cursor:grab;touch-action:none;background:var(--rosso);transform:rotate(calc((var(--cal) - 50)*1.7deg))}
+#gira:active{cursor:grabbing}
+#gira::before{content:"";position:absolute;left:50%;top:9px;width:13px;height:46px;margin-left:-6.5px;border-radius:8px;background:var(--panna)}
+.manopola::before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 8px 0 #E4CDB4,0 14px 22px rgba(74,7,20,.28)}
+.manopola::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;background:radial-gradient(circle at 33% 24%,rgba(255,255,255,.9) 0 5%,rgba(255,255,255,.28) 16%,transparent 44%),radial-gradient(circle at 50% 42%,transparent 52%,rgba(90,5,15,.5))}
+.tacca{position:absolute;background:none;border:0;cursor:pointer;font-weight:800;font-size:15px;line-height:1.15;color:var(--vino);padding:8px;min-height:44px;min-width:74px}
+.tacca.t0{right:calc(100% - 10px);top:-6px;text-align:right}
+.tacca.t1{left:50%;transform:translateX(-50%);bottom:calc(100% - 4px);white-space:nowrap}
+.tacca.t2{left:calc(100% - 10px);top:-6px;text-align:left}
+.tacca[aria-pressed=true]{color:var(--rosso);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px}
+.verdetto{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:center;width:min(100%,560px);text-decoration:none}
+.verdetto img{width:104px;height:120px;object-fit:cover;border-radius:22px;border:5px solid #fff;outline:4px solid var(--rosso)}
+.verdetto b{font-family:var(--tit);font-weight:400;font-size:25px;line-height:1.1;display:block}
+.verdetto span{display:block;font-size:16px;line-height:1.4;margin:4px 0 6px}
+.verdetto em{font-style:normal;font-weight:800;color:var(--rosso);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+@media(min-width:860px){
+  .cucina{padding-top:22px}
+  .fornello{margin-top:26px;width:330px;padding-bottom:54px}
+  .piano .wrap{grid-template-columns:auto minmax(0,560px);justify-content:center;gap:56px;align-items:center}
+  .manopola{margin-top:22px}
+}
+
+/* ---------- il menù sulla tovaglia ---------- */
+.tovaglia{background:var(--quadri);padding:62px 0 76px}
+.carta{background:#fff;border-radius:10px;padding:44px 20px 36px;box-shadow:0 18px 40px rgba(74,7,20,.28);position:relative}
+.carta::before{content:"";position:absolute;inset:9px;border:2px solid var(--rosso);border-radius:5px;pointer-events:none}
+.carta>h2,.carta>p{text-align:center}
+.carta>p{max-width:32em;margin:12px auto 0}
+.portata{display:grid;gap:22px;padding:44px 0 36px;align-items:center}
+.portata + .portata{border-top:3px dotted var(--linea)}
+.teglia{position:relative;display:block;margin:0 6px}
+.teglia .g{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:34px;border:8px solid var(--panna);outline:7px solid var(--rosso);box-shadow:0 14px 26px rgba(74,7,20,.25)}
+.teglia .p{position:absolute;width:42%;aspect-ratio:4/5;object-fit:cover;right:-6px;bottom:-20px;border:6px solid #fff;border-radius:6px;transform:rotate(5deg);box-shadow:0 10px 22px rgba(74,7,20,.35);transition:transform .25s}
+.teglia:hover .p{transform:rotate(0) scale(1.05)}
+.voce{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.voce i{flex:1;border-bottom:4px dotted var(--corallo);min-width:16px}
+.voce b{font-family:var(--tit);font-weight:400;font-size:27px;white-space:nowrap}
+.portata .txt p{max-width:33em}
+.cottura{display:flex;align-items:center;gap:9px;font-weight:800;margin:14px 0 20px}
+.cottura svg{width:20px;height:25px}
+.cottura svg.off{opacity:.2;filter:grayscale(1)}
+@media(min-width:760px){
+  .carta{padding:64px 60px 50px}
+  .portata{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;padding:60px 0}
+  .portata:nth-of-type(even) .teglia{order:2}
+}
+
+/* ---------- il conto ---------- */
+.conto{background:var(--rosa);padding:78px 0 86px}
+.conto .wrap{display:grid;gap:40px;align-items:center;justify-items:center}
+.conto p{max-width:30em;margin:14px 0 0;font-size:18px}
+@media(min-width:860px){.conto .wrap{grid-template-columns:1fr 400px;gap:80px;justify-items:start}}
+.scontrino{width:min(100%,390px);background:#fff;padding:34px 24px 44px;transform:rotate(-1.6deg);filter:drop-shadow(0 14px 18px rgba(74,7,20,.2));font-variant-numeric:tabular-nums;--z:11px;
+ -webkit-mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%;mask:conic-gradient(from -45deg at bottom,#0000,#000 1deg 89deg,#0000 90deg) 50%/calc(2*var(--z)) 100%}
+.scontrino h3{text-align:center;font-size:27px;margin-bottom:16px}
+.scontrino div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:2px dashed var(--linea)}
+.scontrino .sc{color:var(--rosso);font-weight:800}
+.scontrino .tot{font-family:var(--tit);font-size:28px;border:0;padding:14px 0}
+.scontrino .cta{width:100%}
+
+/* ---------- bigliettino ---------- */
+.biglietto{background:var(--vino);color:#fff;padding:80px 0 90px}
+.biglietto .wrap{display:grid;gap:36px;align-items:center}
+@media(min-width:860px){.biglietto .wrap{grid-template-columns:1fr 400px;gap:80px}}
+.biglietto p{max-width:32em;margin:14px 0 24px;font-size:18px}
+#carta{width:min(100%,400px);margin:0 auto;border-radius:16px;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.frasi{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:18px}
+.frasi button{background:none;border:2px solid var(--corallo);color:#fff;border-radius:999px;padding:9px 15px;min-height:44px;font-size:15.5px;font-weight:800;cursor:pointer;text-align:left;line-height:1.25}
+.frasi button[aria-pressed=true]{background:var(--corallo);color:var(--vino)}
+.nomi{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px}
+.nomi label,.libera{font-weight:800;font-size:15px;display:block}
+.nomi input,.libera textarea{width:100%;margin-top:6px;border:0;border-radius:14px;padding:13px 15px;font-size:17px;background:#fff;color:var(--vino)}
+.libera{margin-bottom:14px}.libera textarea{resize:vertical;min-height:58px}
+
+/* ---------- domande ---------- */
+.domande{background:var(--rosa);padding:76px 0 90px}
+.domande .wrap{max-width:780px}
+.domande h2{margin-bottom:22px}
+details{border-bottom:3px solid var(--linea);padding:17px 0}
+summary{font-weight:800;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:0 0 32px;height:32px;border-radius:50%;background:var(--corallo);font-family:var(--tit);font-size:21px;display:grid;place-items:center;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--grigio);margin-top:10px;max-width:42em}
+details a{color:var(--rosso)}
+
+/* ---------- piede ---------- */
+footer{background:var(--corallo);margin-top:170px;position:relative;text-align:center;padding:44px 0 46px}
+.pentola-pie{position:absolute;width:190px;left:50%;transform:translateX(-50%);bottom:calc(100% - 6px)}
+.domande:has(+ footer){padding-bottom:230px}
+.domande + footer{margin-top:0}
+footer a{display:inline-block;font-weight:800;padding:8px 12px}
+.ragione{font-size:15px;margin-top:12px}
+.pagamenti{display:flex;justify-content:center;flex-wrap:wrap;gap:7px;margin-top:18px}
+.pagamenti span{background:#fff;border:2px solid var(--linea);border-radius:8px;padding:3px 9px;font-size:13px;font-weight:800}
+@media(max-width:899px){.ha-sticky footer{padding-bottom:120px}}
+
+/* ---------- pagina prodotto ---------- */
+.hero{display:grid;gap:26px;padding:30px 0 70px}
+@media(min-width:900px){.hero{grid-template-columns:1fr 1fr;gap:56px;align-items:start;padding-top:48px}.gallery{position:sticky;top:96px}}
+.hero h1{font-size:clamp(38px,9.4vw,58px)}
+.hero .cottura{margin:10px 0 0}
+.gallery{display:grid;gap:16px;min-width:0}
+.shot{position:relative;overflow:hidden;background:var(--rosa);border-radius:30px;aspect-ratio:4/5}
+.shot img{width:100%;height:100%;object-fit:cover}
+.principale{touch-action:pan-y;border:8px solid var(--panna);outline:7px solid var(--rosso);margin:7px}
+#fotoMain{transition:opacity .18s}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin:0 7px}
+.thumbs .shot{border-radius:14px;border:3px solid transparent;padding:0;cursor:pointer;aspect-ratio:1}
+.thumbs .shot.on{border-color:var(--rosso)}
+.dots{display:none}
+.manca{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;padding:8px;word-break:break-all}
+.prezzo-top{font-family:var(--tit);font-size:36px;margin:12px 0 10px}
+.prezzo-top small{font-family:var(--font);font-size:16px;color:var(--grigio);margin-left:10px}
+.punti{list-style:none;margin:0 0 24px}
+.punti li{padding:6px 0 6px 34px;position:relative}
+.punti li::before{content:"";position:absolute;left:0;top:10px;width:21px;height:19px;background:var(--rosso);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-106 -102 212 196'%3E%3Cpath d='M0 92C-34 66-104 20-104-38-104-78-74-100-44-100-22-100-8-88 0-72 8-88 22-100 44-100 74-100 104-78 104-38 104 20 34 66 0 92Z'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-106 -102 212 196'%3E%3Cpath d='M0 92C-34 66-104 20-104-38-104-78-74-100-44-100-22-100-8-88 0-72 8-88 22-100 44-100 74-100 104-78 104-38 104 20 34 66 0 92Z'/%3E%3C/svg%3E") center/contain no-repeat}
+.etichetta{font-weight:800;margin:0 0 16px}
+.offerte{display:grid;gap:14px;margin-bottom:24px}
+.offerta{position:relative;display:flex;align-items:center;gap:14px;width:100%;text-align:left;color:var(--vino);background:#fff;border:3px solid var(--linea);border-radius:22px;padding:15px 16px;cursor:pointer;font-size:16px}
+.offerta:hover{border-color:var(--corallo)}
+.offerta.on{border-color:var(--rosso);background:var(--rosa)}
+.radio{flex:0 0 24px;height:24px;border-radius:50%;border:3px solid #E3A9A2;background:#fff}
+.offerta.on .radio{border:7px solid var(--rosso)}
+.offerta .cosa{flex:1;min-width:0;line-height:1.35}
+.offerta .t{font-weight:800;font-size:18px}
+.offerta .s,.offerta .cad{font-size:14.5px;color:var(--grigio)}
+.offerta .risp{display:inline-block;margin-top:4px;font-size:14.5px;font-weight:800;color:var(--rosso)}
+.offerta .prezzi{text-align:right;white-space:nowrap;line-height:1.35}
+.offerta .p{font-family:var(--tit);font-size:22px}
+.tag{position:absolute;top:-13px;right:18px;background:var(--corallo);font-weight:800;font-size:13.5px;border-radius:9px;padding:1px 10px}
+.barrato{opacity:.55;font-size:.7em;margin-right:6px}
+.hero .cta{width:100%}
+.info-acc{margin-top:26px}
+.storie{background:var(--rosa);padding:80px 0}
+.storie .wrap{display:grid;gap:64px}
+.storia{display:grid;gap:24px;align-items:center}
+.storia .foto{border-radius:30px;overflow:hidden;aspect-ratio:1}
+.storia .foto img{width:100%;height:100%;object-fit:cover}
+.storia h2{margin-bottom:12px;font-size:clamp(30px,7vw,46px)}
+.storia p{font-size:18px;max-width:32em}
+@media(min-width:800px){.storia{grid-template-columns:1fr 1fr;gap:64px}.storia:nth-child(even) .foto{order:2}}
+.bordo{height:44px;background:var(--quadri)}
+.scheda{padding:80px 0 76px}
+.scheda .wrap{max-width:780px}
+.scheda dl{display:grid;grid-template-columns:auto 1fr;margin-top:22px}
+.scheda dt,.scheda dd{padding:13px 0;border-bottom:3px dotted var(--linea)}
+.scheda dt{font-weight:800;padding-right:28px}
+.avviso{margin-top:24px;border:3px solid var(--corallo);border-radius:18px;padding:14px 18px}
+.altre{padding:0 0 84px}
+.altre .due{display:grid;gap:22px;margin-top:24px}
+@media(min-width:700px){.altre .due{grid-template-columns:1fr 1fr}}
+.altre a{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;text-decoration:none}
+.altre img{width:120px;aspect-ratio:1;object-fit:cover;border-radius:24px;border:5px solid var(--panna);outline:4px solid var(--rosso)}
+.altre b{font-family:var(--tit);font-weight:400;font-size:23px;line-height:1.1;display:block;margin-bottom:4px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:3px solid var(--linea);padding:11px 16px calc(13px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:14px;transform:translateY(130%);transition:transform .2s}
+.sticky.on{transform:none}
+.sticky .p{font-family:var(--tit);font-size:21px;line-height:1.1;white-space:nowrap}
+.sticky .p small{display:block;font-family:var(--font);font-size:13px;color:var(--grigio)}
+.sticky .cta{flex:1;padding:14px 12px;font-size:16.5px}
+@media(min-width:900px){.sticky{display:none}}
+
+/* ---------- pagine di testo ---------- */
+.testo-pagina main{max-width:760px;margin:0 auto;padding:54px 20px 40px}
+.testo-pagina h1{font-size:clamp(36px,8vw,52px)}
+.testo-pagina h2{font-size:25px;margin:34px 0 8px}
+.testo-pagina p{margin-bottom:12px}
+.testo-pagina ul,.testo-pagina ol{margin:0 0 14px 22px}
+.testo-pagina li{margin-bottom:6px}
+.testo-pagina main a:not(.cta){color:var(--rosso);overflow-wrap:anywhere}
+.agg{color:var(--grigio);font-size:15px;margin-top:8px}
+.box{background:var(--rosa);border-radius:20px;padding:18px 22px;margin:18px 0}
+.box p:last-child{margin:0}
+.testo-pagina main .cta{margin:8px 0 12px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}

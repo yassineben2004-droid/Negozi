@@ -1,0 +1,10 @@
+{
+  "name": "cuoricotto",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CuoriCotto - store Italia (giocattoli) con checkout Stripe integrato",
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "stripe": "^17.0.0"
+  }
+}

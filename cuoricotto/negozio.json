@@ -1,0 +1,93 @@
+{
+  "slug": "cuoricotto",
+  "nome": "CuoriCotto",
+  "dominio": "",
+  "prefisso": "CC",
+  "accento": "#C4121F",
+  "sconti": {
+    "2": 10,
+    "3": 12
+  },
+  "unita_plurale": "regali",
+  "nav": "Il menù",
+  "prodotto_breve": "Regali di coppia",
+  "emoji": "💘",
+  "ordine": [
+    "museo",
+    "cuscino",
+    "bradipo"
+  ],
+  "prodotti": {
+    "museo": {
+      "nome": "Mini Museo di Noi",
+      "breve": "Mini Museo di Noi",
+      "pagina": "mini-museo-di-noi.html",
+      "prezzo": 4990,
+      "emoji": "🖼️",
+      "accento": "#C4121F",
+      "unita": [
+        "museo",
+        "musei"
+      ],
+      "sotto": [
+        "La vostra storia, appesa",
+        "Uno per voi, uno per gli amici sposi",
+        "Uno per ogni coppia di famiglia"
+      ],
+      "foto": [
+        "img/museo-1.jpg",
+        "img/museo-2.jpg",
+        "img/museo-3.jpg",
+        "img/museo-4.jpg"
+      ],
+      "opzioni": []
+    },
+    "cuscino": {
+      "nome": "Cuscino Passenger Princess",
+      "breve": "Cuscino Passenger Princess",
+      "pagina": "cuscino-passenger-princess.html",
+      "prezzo": 6990,
+      "emoji": "👑",
+      "accento": "#C4121F",
+      "unita": [
+        "cuscino",
+        "cuscini"
+      ],
+      "sotto": [
+        "Per chi dorme prima del casello",
+        "Uno in auto, uno sul divano",
+        "Per lei, per la sorella, per la mamma"
+      ],
+      "foto": [
+        "img/cuscino-1.jpg",
+        "img/cuscino-2.jpg",
+        "img/cuscino-3.jpg"
+      ],
+      "opzioni": []
+    },
+    "bradipo": {
+      "nome": "Bradipo Abbraccione",
+      "breve": "Bradipo Abbraccione",
+      "pagina": "bradipo-abbraccione.html",
+      "prezzo": 5990,
+      "emoji": "🦥",
+      "accento": "#C4121F",
+      "unita": [
+        "bradipo",
+        "bradipi"
+      ],
+      "sotto": [
+        "Per chi vive lontano",
+        "Uno a testa, stesso abbraccio",
+        "Per tutta la famiglia"
+      ],
+      "foto": [
+        "img/bradipo-1.jpg",
+        "img/bradipo-2.jpg",
+        "img/bradipo-3.jpg",
+        "img/bradipo-4.jpg"
+      ],
+      "opzioni": []
+    }
+  }
+}
