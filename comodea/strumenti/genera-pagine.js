@@ -45,10 +45,8 @@ const T = {
     ],
     "avviso": "<b>Usala così:</b> da seduti e su un pavimento piano. Non salirci in piedi, non usarla vicino a scale o gradini e non lasciarla come gioco ai bambini.",
     "faq": [
-      ["Che misure ha e quanto peso regge?", "Prima di ordinare scrivici a <a href=\"mailto:comodea@yassocorporation.site\">comodea@yassocorporation.site</a>: ti rispondiamo con misure e portata indicate dal produttore, così sai se è adatta a te."],
-      ["Va bene sul mio pavimento?", "È pensata per pavimenti piani e lisci come piastrelle, graniglia, laminato e parquet. Tieni le ruote pulite, così non trascinano granelli. Su tappeti alti e fughe molto larghe scorre meno."],
-      ["Posso usarla se ho mal di schiena?", "È una sedia, non un ausilio medico: ti evita di stare in ginocchio, ma non cura niente. Se hai un problema alla schiena o alle ginocchia, chiedi prima al tuo medico."],
-      ["Le foto sono del prodotto reale?", "Le scene nelle foto e nei video sono ricostruzioni digitali che mostrano come si usa. Forma e colore sono quelli della sedia che ricevi, con piccole differenze possibili nei dettagli."]
+      ["Su quali pavimenti va bene?", "Su tutti quelli piani e lisci di casa: piastrelle, graniglia, marmo, laminato e parquet."],
+      ["Dove posso usarla?", "Battiscopa, forno, ante basse, cassetti, lavastoviglie e mobili del bagno: ovunque di solito ti tocca inginocchiarti."]
     ]
   }
 };
@@ -56,7 +54,7 @@ const T = {
 /* stesse domande su tutte le pagine */
 const FAQ_COMUNI = [
   ['Quanto ci vorrà per il mio pacco?', "Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi. Ricevi il codice di tracciamento via email appena parte."],
-  ['Resi e rimborsi', 'Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato la sedia. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.'],
+  ['Resi e rimborsi', 'Hai 14 giorni dalla consegna per cambiare idea. Le spese di restituzione sono a carico tuo. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.'],
   ['Se ne prendo due?', `Il carrello toglie da solo il ${S2}% da tutto l'ordine, senza codici. Funziona anche se le compri per due case diverse.`]
 ];
 
