@@ -24,7 +24,7 @@ const CATALOGO = {
       "nome": "Mini Museo di Noi",
       "breve": "Mini Museo di Noi",
       "pagina": "mini-museo-di-noi.html",
-      "prezzo": 4990,
+      "prezzo": 4490,
       "emoji": "🖼️",
       "accento": "#C4121F",
       "unita": [
