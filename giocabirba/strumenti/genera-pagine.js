@@ -48,8 +48,7 @@ const T = {
       ["Da che età si può usare?", "Dai 4 anni in su. Non è adatto a bambini sotto i 36 mesi."],
       ["Serve il telefono o internet?", "No. Si accende, si gira il volante e si gioca. Non c'è nessuna app da scaricare."],
       ["Le pile sono incluse?", "No, funziona con pile AA che trovi in qualsiasi supermercato. Se è un regalo, mettile nel pacchetto: ti ringrazieranno."],
-      ["Si può usare in auto?", "Sì, appoggiato sulle gambe e con il bambino allacciato al seggiolino. È lungo 43 cm, quindi controlla di avere spazio sul sedile."],
-      ["Le foto sono del prodotto reale?", "Alcune scene nelle foto e nei video sono ricostruzioni digitali che mostrano come si gioca. Forma, colori e misure sono quelli del volante che ricevi, con piccole differenze possibili nei dettagli."]
+      ["Si può usare in auto?", "Sì, appoggiato sulle gambe e con il bambino allacciato al seggiolino. È lungo 43 cm, quindi controlla di avere spazio sul sedile."]
     ]
   }
 };

@@ -31,3 +31,7 @@ La homepage è la pagina prodotto (un solo prodotto). Per cambiare prezzi o test
 - [ ] Stripe → Payment method domains: aggiungere {{DOMINIO}} (Apple Pay / Google Pay)
 - [ ] ID pixel in meta.js + variabili META su Vercel; dominio verificato in Business Manager
 - [ ] Ordine di prova con `?codice=` e controllo dell'evento Purchase in Gestione eventi → Test eventi
+
+## FAQ
+Solo domande che aiutano a comprare. Niente "scrivici prima di ordinare", niente domande che creano dubbi (foto reali, ecc.).
+Le avvertenze d'uso stanno nella scheda prodotto, le precisazioni sulle foto nei termini di vendita.

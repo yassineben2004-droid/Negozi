@@ -81,9 +81,8 @@ const T = {
 /* stesse domande su tutte le pagine */
 const FAQ_COMUNI = [
   ['Come funzionano gli sconti?', `Più regali metti nel carrello, meno paghi: 2 regali -${S2}%, 3 o più -${S3}% su tutto, anche diversi tra loro. Si applica da solo, senza codici.`],
-  ['Quanto ci vorrà per il mio pacco?', "Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi. Sono tempi indicativi e non possiamo garantire un giorno preciso: se ti serve per una data, scrivici prima di ordinare. Appena parte ricevi il codice di tracciamento via email."],
-  ['Resi e rimborsi', 'Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato il prodotto. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.'],
-  ['Le foto sono dei prodotti reali?', 'Alcune scene sono ricostruzioni digitali che mostrano il prodotto in uso. Forma, colori e misure sono quelli del prodotto che ricevi, con piccole differenze possibili nei dettagli. Fiocchi, stoviglie e tovaglie non sono inclusi.']
+  ['Quanto ci vorrà per il mio pacco?', "Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi. Sono tempi indicativi. Appena parte ricevi il codice di tracciamento via email."],
+  ['Resi e rimborsi', 'Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato il prodotto. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.']
 ];
 
 /* ============================================================

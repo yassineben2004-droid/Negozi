@@ -67,19 +67,15 @@ const T = {
       ],
       [
         "Va bene con il mio phon?",
-        "Il collare del tubo è regolabile e si adatta alla maggior parte degli asciugacapelli a mano. Se il tuo phon ha un beccuccio molto largo o molto particolare scrivici prima di ordinare e ti diciamo se va bene."
+        "Il collare del tubo è regolabile e si adatta alla maggior parte degli asciugacapelli a mano. Lo infili sul beccuccio, lo stringi e sei pronta."
       ],
       [
         "Va bene per i capelli ricci?",
         "Sì, è pensata soprattutto per ricci e mossi: l'aria arriva diffusa e senza spostare le ciocche, e l'interno in raso è delicato sui capelli."
       ],
       [
-        "Si scalda troppo?",
-        "Usa il phon a temperatura media o bassa, come faresti con un diffusore, e non lasciarlo acceso senza controllarlo. La cuffia non va usata con capelli bagnati fradici da gocciolare: tampona prima con un asciugamano."
-      ],
-      [
-        "Le foto sono del prodotto reale?",
-        "Le scene nelle foto e nei video mostrano come si usa la cuffia. Il prodotto che ricevi è quello che vedi: colori e dettagli possono variare leggermente."
+        "A che temperatura uso il phon?",
+        "Media o bassa, come con un diffusore. Prima tampona i capelli con un asciugamano, e non lasciare il phon acceso senza controllarlo."
       ]
     ]
   }
@@ -308,7 +304,7 @@ ${onda('su', '#c2457a')}
       <div><span class="em">💆‍♀️</span><b>Solo capelli</b>Facciamo una cosa sola: rendere la piega a casa più facile.</div>
       <div><span class="em">🎁</span><b>2 pezzi -${S2}%, 3+ -${S3}%</b>Gli sconti bundle si applicano da soli nel carrello, anche su prodotti diversi.</div>
       <div><span class="em">🚚</span><b>Spedizione gratuita</b>In tutta Italia, con tracciamento via email appena il pacco parte.</div>
-      <div><span class="em">💬</span><b>Persone vere</b>Scrivi a ${C.email} e ti risponde una persona vera.</div>
+      <div><span class="em">🔒</span><b>Pagamento sicuro</b>Carta, Apple Pay e Google Pay, gestiti da Stripe.</div>
     </div>
   </div>
 </section>

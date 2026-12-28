@@ -247,7 +247,7 @@ ${onda('su', '{{ACCENTO}}')}
       <div><span class="em">{{EMOJI}}</span><b>{{PERCHE_TITOLO}}</b>{{PERCHE_TESTO}}</div>
       <div><span class="em">🎁</span><b>2 pezzi -${S2}%, 3+ -${S3}%</b>Gli sconti bundle si applicano da soli nel carrello, anche su prodotti diversi.</div>
       <div><span class="em">🚚</span><b>Spedizione gratuita</b>In tutta Italia, con tracciamento via email appena il pacco parte.</div>
-      <div><span class="em">💬</span><b>Persone vere</b>Scrivi a ${C.email} e ti risponde una persona vera.</div>
+      <div><span class="em">🔒</span><b>Pagamento sicuro</b>Carta, Apple Pay e Google Pay, gestiti da Stripe.</div>
     </div>
   </div>
 </section>
