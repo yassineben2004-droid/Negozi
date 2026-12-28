@@ -13,7 +13,7 @@ const prezzoN = n => Math.round(P.prezzo * n * (100 - C.scontoPer(n)) / 100);
 const SOTTO = P.sotto || ['Per te', 'Uno per te, uno da regalare', 'Per tutta la famiglia'];
 const OFFERTE = [
   { n: 1, titolo: '1 ' + uno,   sotto: SOTTO[0] },
-  { n: 2, titolo: '2 ' + tanti, sotto: SOTTO[1], tag: 'Una a testa' }
+  { n: 2, titolo: '2 ' + tanti, sotto: SOTTO[1] }
 ];
 
 let off = OFFERTE[0];

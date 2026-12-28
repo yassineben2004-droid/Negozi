@@ -62,12 +62,12 @@ function mailCliente({ numero, nome, prodotto, variante, qta, totale, indirizzo,
   const riga = (a, b) => `<tr><td style="padding:8px 0;color:#5b6b82">${a}</td><td style="padding:8px 0;text-align:right;color:#0b1b33;font-weight:600">${b}</td></tr>`;
   const html = `
 <div style="background:#eef3f9;padding:24px 12px;font-family:Helvetica,Arial,sans-serif">
-  <div style="max-width:520px;margin:0 auto;background:#ffffff;border-radius:14px;overflow:hidden">
-    <div style="background:#1F4A3D;padding:18px;text-align:center">
-      <img src="${SITO}/img/logo.png" alt="Comodea" height="64" style="height:64px;width:auto">
+  <div style="max-width:520px;margin:0 auto;background:#ffffff;border-radius:4px;overflow:hidden">
+    <div style="background:#16352B;padding:18px;text-align:center">
+      <span style="font-size:26px;font-weight:700;letter-spacing:-1px;color:#ffffff">Comodea</span>
     </div>
     <div style="padding:28px 24px">
-      <h1 style="margin:0 0 10px;font-size:22px;color:#0b1b33">Grazie${nome ? ' ' + esc(nome) : ''}! Il tuo ordine è confermato 🎉</h1>
+      <h1 style="margin:0 0 10px;font-size:22px;color:#0b1b33">Grazie${nome ? ' ' + esc(nome) : ''}! Il tuo ordine è confermato</h1>
       <p style="margin:0 0 20px;color:#5b6b82;font-size:15px;line-height:1.5">
         Abbiamo ricevuto il pagamento. Appena il pacco parte ti scriviamo di nuovo con il numero di tracciamento.
       </p>
@@ -162,7 +162,7 @@ module.exports = async (req, res) => {
       from: `"Comodea" <${process.env.GMAIL_USER}>`,
       to: pi.receipt_email,
       replyTo: EMAIL_STORE,
-      subject: `Ordine ${dati.numero} confermato 🎉`,
+      subject: `Ordine ${dati.numero} confermato`,
       html, text
     });
 

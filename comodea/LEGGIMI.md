@@ -2,7 +2,7 @@
 Online su https://comodea-store.vercel.app (manca ancora un dominio suo).
 
 - Prezzi e foto: `catalogo.js`. Testi: `strumenti/genera-pagine.js`. Poi `node strumenti/genera-pagine.js`.
-- `pavimento.js` è il pavimento di graniglia della home che si pulisce spingendo la sedia.
+- Stile: sobrio, da catalogo di arredo. Un solo carattere (Schibsted Grotesk), verde bottiglia e grigio chiaro, angoli vivi. Niente faccine, colori vivaci o testi tondi.
 - Ordini `CO-xxxxxxxx`, pagamenti con `metadata.negozio = 'comodea'` nella Centrale.
 - Niente promesse di salute ("basta mal di schiena"): si dice "senza inginocchiarti".
 

@@ -27,41 +27,41 @@ function salva(a) {
 
 /* ---------- stile del pannello ---------- */
 const css = `
-.cart-btn{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:transparent;border:0;color:#1F4A3D;font-size:22px;cursor:pointer;padding:6px 8px;line-height:1}
-.cart-btn .n{position:absolute;top:-2px;right:-3px;min-width:19px;height:19px;border-radius:10px;background:#FF7A4D;color:#12332A;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 5px;font-family:'Figtree',system-ui,sans-serif}
+.cart-btn{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:transparent;border:0;color:#16352B;font-size:22px;cursor:pointer;padding:6px 8px;line-height:1}
+.cart-btn .n{position:absolute;top:-2px;right:-3px;min-width:19px;height:19px;border-radius:4px;background:#16352B;color:#fff;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 5px;font-family:'Schibsted Grotesk',system-ui,sans-serif}
 .cart-btn .n[hidden]{display:none}
 .cart-velo{position:fixed;inset:0;background:rgba(18,51,42,.45);z-index:90;opacity:0;pointer-events:none;transition:.2s}
 .cart-velo.on{opacity:1;pointer-events:auto}
-.cart-pan{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#FFF4E0;z-index:91;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;font-family:'Figtree',system-ui,sans-serif;color:#1F4A3D}
+.cart-pan{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:#EEF1EE;z-index:91;transform:translateX(105%);transition:.25s;display:flex;flex-direction:column;font-family:'Schibsted Grotesk',system-ui,sans-serif;color:#16352B}
 .cart-pan.on{transform:none;box-shadow:-10px 0 40px rgba(18,51,42,.18)}
-.cart-testa{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:#1F4A3D;color:#FFF4E0}
-.cart-testa b{font-family:'Fredoka';font-weight:600;font-size:20px}
-.cart-testa button{background:none;border:0;color:#FFF4E0;font-size:26px;cursor:pointer;line-height:1}
+.cart-testa{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;background:#16352B;color:#fff}
+.cart-testa b{font-family:'Schibsted Grotesk';font-weight:600;font-size:20px}
+.cart-testa button{background:none;border:0;color:#fff;font-size:26px;cursor:pointer;line-height:1}
 .cart-corpo{flex:1;overflow:auto;padding:14px 16px}
-.cart-bundle{background:#FFE9B8;border:1px solid #F3CF7C;color:#5A3F00;border-radius:12px;padding:11px 13px;font-size:13.5px;margin-bottom:12px;line-height:1.4}
+.cart-bundle{background:#fff;border:1px solid #CDD5CF;color:#16352B;border-radius:4px;padding:11px 13px;font-size:13.5px;margin-bottom:12px;line-height:1.4}
 .cart-bundle.ok{background:#e6f6ee;border-color:#bfe6d2;color:#145c3f}
-.cart-riga{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #E6DAC2;border-radius:13px;padding:10px;margin-bottom:9px}
-.cart-riga .mini{width:58px;height:58px;flex:0 0 58px;border-radius:10px;overflow:hidden;background:#FFF4E0;display:flex;align-items:center;justify-content:center;font-size:24px}
+.cart-riga{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #CDD5CF;border-radius:4px;padding:10px;margin-bottom:9px}
+.cart-riga .mini{width:58px;height:58px;flex:0 0 58px;border-radius:4px;overflow:hidden;background:#EEF1EE;display:flex;align-items:center;justify-content:center;font-size:24px}
 .cart-riga .mini img{width:100%;height:100%;object-fit:cover}
 .cart-riga .cosa{flex:1;min-width:0}
-.cart-riga .nm{font-weight:700;font-size:14px;color:#1F4A3D}
-.cart-riga .dt{font-size:12.5px;color:#55685F;margin-top:1px}
+.cart-riga .nm{font-weight:700;font-size:14px;color:#16352B}
+.cart-riga .dt{font-size:12.5px;color:#56645D;margin-top:1px}
 .cart-riga .pr{font-weight:700;font-size:14px;white-space:nowrap}
 .cart-riga .via{background:none;border:0;color:#9aa5b5;font-size:20px;cursor:pointer;padding:2px 4px;line-height:1}
-.cart-vuoto{text-align:center;color:#55685F;padding:30px 10px;font-size:15px}
-.cart-sugg h4{font-size:12px;letter-spacing:.8px;color:#55685F;margin:18px 0 9px}
+.cart-vuoto{text-align:center;color:#56645D;padding:30px 10px;font-size:15px}
+.cart-sugg h4{font-size:12px;letter-spacing:.8px;color:#56645D;margin:18px 0 9px}
 .cart-sugg .lista{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
-.cart-sugg a{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid #E6DAC2;border-radius:11px;padding:8px;text-decoration:none;color:#1F4A3D;font-size:12.5px;font-weight:700;line-height:1.25}
-.cart-sugg a .mini{width:38px;height:38px;flex:0 0 38px;border-radius:8px;overflow:hidden;background:#FFF4E0;display:flex;align-items:center;justify-content:center;font-size:18px}
+.cart-sugg a{display:flex;gap:8px;align-items:center;background:#fff;border:1px solid #CDD5CF;border-radius:4px;padding:8px;text-decoration:none;color:#16352B;font-size:12.5px;font-weight:700;line-height:1.25}
+.cart-sugg a .mini{width:38px;height:38px;flex:0 0 38px;border-radius:4px;overflow:hidden;background:#EEF1EE;display:flex;align-items:center;justify-content:center;font-size:18px}
 .cart-sugg a .mini img{width:100%;height:100%;object-fit:cover}
-.cart-sugg a small{display:block;font-weight:600;color:#55685F}
-.cart-piede{border-top:1px solid #E6DAC2;background:#fff;padding:14px 18px calc(14px + env(safe-area-inset-bottom))}
-.cart-t{display:flex;justify-content:space-between;font-size:14px;color:#55685F;margin-bottom:6px}
+.cart-sugg a small{display:block;font-weight:600;color:#56645D}
+.cart-piede{border-top:1px solid #CDD5CF;background:#fff;padding:14px 18px calc(14px + env(safe-area-inset-bottom))}
+.cart-t{display:flex;justify-content:space-between;font-size:14px;color:#56645D;margin-bottom:6px}
 .cart-t.sc span:last-child{color:#1f9d6b;font-weight:700}
-.cart-t.fin{font-size:18px;font-weight:700;color:#1F4A3D;margin:8px 0 12px}
-.cart-vai{display:block;width:100%;background:#1F4A3D;color:#FFF4E0;border:0;border-radius:40px;padding:17px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit}
+.cart-t.fin{font-size:18px;font-weight:700;color:#16352B;margin:8px 0 12px}
+.cart-vai{display:block;width:100%;background:#16352B;color:#fff;border:0;border-radius:4px;padding:17px;font-size:16px;font-weight:700;cursor:pointer;text-align:center;text-decoration:none;font-family:inherit}
 .cart-vai[aria-disabled=true]{opacity:.5;pointer-events:none}
-.cart-nota{font-size:11.5px;color:#55685F;text-align:center;margin-top:8px}
+.cart-nota{font-size:11.5px;color:#56645D;text-align:center;margin-top:8px}
 `;
 
 function monta() {
@@ -107,9 +107,9 @@ function messaggioBundle(q) {
   const attuale = C.scontoPer(q);
   if (prossima) {
     const manca = prossima - q;
-    return `<div class="cart-bundle">🎁 Aggiungi <b>${manca} ${manca === 1 ? 'altro pezzo' : 'altri pezzi'}</b> e paghi <b>il ${C.sconti[prossima]}% in meno su tutto</b>${attuale ? ` invece del ${attuale}%` : ''}.</div>`;
+    return `<div class="cart-bundle">Aggiungi <b>${manca} ${manca === 1 ? 'altro pezzo' : 'altri pezzi'}</b> e paghi <b>il ${C.sconti[prossima]}% in meno su tutto</b>${attuale ? ` invece del ${attuale}%` : ''}.</div>`;
   }
-  return `<div class="cart-bundle ok">✅ Sconto bundle massimo sbloccato: <b>-${attuale}% su tutto il carrello</b>.</div>`;
+  return `<div class="cart-bundle ok">Hai lo sconto del <b>${attuale}% su tutto il carrello</b>.</div>`;
 }
 
 function miniFoto(prod) {
@@ -122,7 +122,7 @@ function disegna() {
   const piede = document.getElementById('cartPiede');
   const tot = C.totale(a);
   if (!a.length) {
-    corpo.innerHTML = `<div class="cart-vuoto">Il carrello è vuoto.<br>Scegli qualcosa di comodo e torna qui.</div>` + suggerimenti([]);
+    corpo.innerHTML = `<div class="cart-vuoto">Il carrello è vuoto.<br>La sedia è nella pagina prodotto.</div>` + suggerimenti([]);
     piede.innerHTML = `<a class="cart-vai" aria-disabled="true">Vai al pagamento</a>`;
     return;
   }
@@ -141,13 +141,13 @@ function disegna() {
     <div class="cart-t"><span>Spedizione</span><span style="color:#1f9d6b;font-weight:700">Gratuita</span></div>
     <div class="cart-t fin"><span>Totale</span><span>${fmt(tot.importo)}</span></div>
     <a class="cart-vai" href="checkout.html">Vai al pagamento</a>
-    <div class="cart-nota">🔒 Pagamento sicuro · carta, Apple Pay, Google Pay</div>`;
+    <div class="cart-nota">Pagamento sicuro · carta, Apple Pay, Google Pay</div>`;
 }
 
 function suggerimenti(presenti) {
   const altri = C.visibili.filter(id => !presenti.includes(id)).slice(0, 4);
   if (!altri.length) return '';
-  return `<div class="cart-sugg"><h4>${presenti.length ? 'Aggiungi anche' : 'Le nostre cose comode'}</h4><div class="lista">` +
+  return `<div class="cart-sugg"><h4>${presenti.length ? 'Aggiungi anche' : 'Da mettere nel carrello'}</h4><div class="lista">` +
     altri.map(id => { const p = C.prodotti[id];
       return `<a href="${p.pagina}"><span class="mini">${miniFoto(p)}</span><span>${esc(p.breve)}<small>${fmt(p.prezzo)}</small></span></a>`; }).join('') +
     `</div></div>`;

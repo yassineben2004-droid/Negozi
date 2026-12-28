@@ -8,46 +8,46 @@
 <script src="https://js.stripe.com/v3/"></script>
 <script src="meta.js"></script>
 <style>
-@font-face{font-family:'Fredoka';src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:'Figtree';font-weight:500;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:'Figtree';font-weight:700;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Schibsted Grotesk';font-weight:400;font-display:swap;src:url(fonts/grotesk-400.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:500;font-display:swap;src:url(fonts/grotesk-500.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:700;font-display:swap;src:url(fonts/grotesk-700.woff2) format('woff2')}
 :root{
-  --notte:#1F4A3D;
-  --sabbia:#FFF4E0;
+  --notte:#16352B;
+  --sabbia:#EEF1EE;
   --bianco:#ffffff;
-  --testo:#1F4A3D;
-  --grigio:#55685F;
-  --linea:#E6DAC2;
-  --squalo:#1F6B56;
-  --corallo:#1F4A3D;
+  --testo:#16352B;
+  --grigio:#56645D;
+  --linea:#CDD5CF;
+  --squalo:#16352B;
+  --corallo:#16352B;
   --ok:#1f9d6b;
-  --font:'Figtree',system-ui,sans-serif;
+  --font:'Schibsted Grotesk',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:var(--font);background:var(--sabbia);color:var(--testo);line-height:1.5;-webkit-font-smoothing:antialiased}
 a{color:var(--squalo)}
 
-header{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;background:#fff;border-bottom:1px solid #E6DAC2}
-.indietro{font-size:13px;color:#1F4A3D;font-weight:700;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:8px 18px;background:#fff;border-bottom:1px solid #CDD5CF}
+.indietro{font-size:13px;color:#16352B;font-weight:700;text-decoration:none}
 
 .wrap{max-width:980px;margin:0 auto;padding:22px 18px 60px}
 .cols{display:grid;gap:22px}
 @media(min-width:880px){.cols{grid-template-columns:1.25fr .85fr;gap:44px;align-items:start}}
 @media(max-width:879px){.riepilogo{order:-1}}
 
-h1{font-size:24px;font-family:'Fredoka';font-weight:600;margin-bottom:20px;color:var(--notte)}
+h1{font-size:24px;font-family:'Schibsted Grotesk';font-weight:600;margin-bottom:20px;color:var(--notte)}
 h2{font-size:18px;font-weight:700;color:var(--notte);margin:26px 0 12px}
 h2:first-of-type{margin-top:0}
 
 /* riepilogo */
-.riepilogo{background:var(--bianco);border:1px solid var(--linea);border-radius:16px;padding:18px 20px}
+.riepilogo{background:var(--bianco);border:1px solid var(--linea);border-radius:4px;padding:18px 20px}
 @media(min-width:880px){.riepilogo{position:sticky;top:24px}}
 .righe{padding-bottom:6px;border-bottom:1px solid var(--linea)}
 .riga-prod{display:flex;gap:12px;align-items:center;margin-bottom:10px}
 .riga-prod .pr{margin-left:auto;font-weight:700;font-size:14px;white-space:nowrap}
 .mini .em{display:flex;width:100%;height:100%;align-items:center;justify-content:center;font-size:24px}
 .modifica{display:inline-block;font-size:13px;margin:4px 0 2px}
-.mini{width:62px;height:62px;border-radius:11px;flex:0 0 62px;background:var(--sabbia);overflow:hidden}
+.mini{width:62px;height:62px;border-radius:4px;flex:0 0 62px;background:var(--sabbia);overflow:hidden}
 .mini img{width:100%;height:100%;object-fit:cover}
 .riga-prod .nome{font-weight:700;font-size:15px;color:var(--notte)}
 .riga-prod .var{font-size:13px;color:var(--grigio);margin-top:2px}
@@ -60,12 +60,12 @@ h2:first-of-type{margin-top:0}
 .campo label{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:var(--grigio)}
 input[type=text],input[type=email],input[type=tel],select{
   width:100%;background:var(--bianco);
-  border:1px solid var(--linea);border-radius:11px;
+  border:1px solid var(--linea);border-radius:4px;
   padding:14px 15px;font-size:16px;color:var(--testo);
   font-family:var(--font);outline:none;transition:.15s;
 }
 input::placeholder{color:#a3acb9}
-input:focus{border-color:var(--squalo);box-shadow:0 0 0 3px rgba(31,107,86,.18)}
+input:focus{border-color:var(--squalo);box-shadow:0 0 0 3px rgba(22,53,43,.18)}
 .due{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 
 #payment-element{margin-top:6px}
@@ -73,22 +73,23 @@ input:focus{border-color:var(--squalo);box-shadow:0 0 0 3px rgba(31,107,86,.18)}
 .paga{
   width:100%;margin-top:22px;
   background:var(--corallo);color:#fff;
-  border:0;border-radius:40px;padding:19px;
+  border:0;border-radius:4px;padding:19px;
   font-size:17px;font-weight:700;cursor:pointer;font-family:var(--font);
   
 }
 .paga:disabled{opacity:.55;cursor:not-allowed;box-shadow:none}
 .nota{margin-top:14px;font-size:12.5px;color:var(--grigio);text-align:center}
-.errore{margin-top:14px;background:#fff0f0;border:1px solid #f5c2c2;color:#b42318;padding:13px 15px;border-radius:11px;font-size:14px;display:none}
+.errore{margin-top:14px;background:#fff0f0;border:1px solid #f5c2c2;color:#b42318;padding:13px 15px;border-radius:4px;font-size:14px;display:none}
 .caricamento{color:var(--grigio);font-size:14px;padding:30px 0;text-align:center}
 .spinner{display:inline-block;width:15px;height:15px;border:2px solid rgba(255,255,255,.4);border-top-color:#fff;border-radius:50%;animation:gira .7s linear infinite;vertical-align:-2px;margin-right:7px}
 @keyframes gira{to{transform:rotate(360deg)}}
+header a{text-decoration:none}
 </style>
 </head>
 <body data-no-cart>
 
 <header>
-  <a href="index.html"><img src="img/logo.svg" alt="Comodea" style="height:42px;width:auto;display:block"></a>
+  <a href="index.html"><span style="font-weight:700;font-size:25px;letter-spacing:-.045em;color:#16352B">Comodea</span></a>
   <a class="indietro" href="index.html">Torna al negozio</a>
 </header>
 
@@ -154,7 +155,7 @@ input:focus{border-color:var(--squalo);box-shadow:0 0 0 3px rgba(31,107,86,.18)}
         <div class="errore" id="errore"></div>
         <div class="nota">Cliccando “Paga” confermi l'ordine e accetti i <a href="terms.html" target="_blank">Termini di vendita</a> e le <a href="shipping.html#returns" target="_blank">condizioni di reso</a>. I tuoi dati sono trattati come indicato nella <a href="privacy.html" target="_blank">Privacy policy</a>.</div>
         <div class="nota">Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi.</div>
-        <div class="nota">🔒 Pagamento protetto da Stripe. I dati della carta non transitano mai dai nostri server.</div>
+        <div class="nota">Pagamento protetto da Stripe. I dati della carta non transitano mai dai nostri server.</div>
       </form>
     </div>
 
@@ -257,21 +258,21 @@ async function avvia(){
     appearance:{
       theme:'stripe',
       variables:{
-        colorPrimary:'#1F6B56',
+        colorPrimary:'#16352B',
         colorBackground:'#ffffff',
-        colorText:'#1F4A3D',
+        colorText:'#16352B',
         colorTextPlaceholder:'#a3acb9',
         colorDanger:'#b42318',
         fontFamily:'Helvetica Neue, Helvetica, Arial, sans-serif',
-        borderRadius:'11px',
+        borderRadius:'4px',
         spacingUnit:'4px'
       },
       rules:{
-        '.Input':{ border:'1px solid #E6DAC2', padding:'14px 15px', boxShadow:'none' },
-        '.Input:focus':{ border:'1px solid #1F6B56', boxShadow:'0 0 0 3px rgba(31,107,86,.18)' },
-        '.Label':{ color:'#55685F', fontWeight:'600', fontSize:'13px' },
-        '.Tab':{ border:'1px solid #E6DAC2', boxShadow:'none' },
-        '.Tab--selected':{ border:'1px solid #1F6B56', color:'#1F6B56' }
+        '.Input':{ border:'1px solid #CDD5CF', padding:'14px 15px', boxShadow:'none' },
+        '.Input:focus':{ border:'1px solid #16352B', boxShadow:'0 0 0 3px rgba(22,53,43,.18)' },
+        '.Label':{ color:'#56645D', fontWeight:'600', fontSize:'13px' },
+        '.Tab':{ border:'1px solid #CDD5CF', boxShadow:'none' },
+        '.Tab--selected':{ border:'1px solid #16352B', color:'#16352B' }
       }
     }
   });

@@ -26,14 +26,14 @@ const CATALOGO = {
       "pagina": "sedia-con-ruote.html",
       "prezzo": 6990,
       "emoji": "🪑",
-      "accento": "#1F4A3D",
+      "accento": "#16352B",
       "unita": [
         "sedia",
         "sedie"
       ],
       "sotto": [
         "Per casa tua",
-        "Una per te, una per tua mamma"
+        "Una per te, una da regalare"
       ],
       "foto": [
         "img/sedia-1.jpg",

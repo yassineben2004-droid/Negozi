@@ -8,20 +8,20 @@
 <script src="https://js.stripe.com/v3/"></script>
 <script src="meta.js"></script>
 <style>
-@font-face{font-family:'Fredoka';src:url(fonts/fredoka-latin-600-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:'Figtree';font-weight:500;src:url(fonts/figtree-latin-500-normal.woff2) format('woff2');font-display:swap}
-@font-face{font-family:'Figtree';font-weight:700;src:url(fonts/figtree-latin-700-normal.woff2) format('woff2');font-display:swap}
-:root{--notte:#1F4A3D;--sabbia:#FFF4E0;--corallo:#1F4A3D;--testo:#1F4A3D;--grigio:#55685F}
+@font-face{font-family:'Schibsted Grotesk';font-weight:400;font-display:swap;src:url(fonts/grotesk-400.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:500;font-display:swap;src:url(fonts/grotesk-500.woff2) format('woff2')}
+@font-face{font-family:'Schibsted Grotesk';font-weight:700;font-display:swap;src:url(fonts/grotesk-700.woff2) format('woff2')}
+:root{--notte:#16352B;--sabbia:#EEF1EE;--corallo:#16352B;--testo:#16352B;--grigio:#56645D}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Figtree',system-ui,sans-serif;background:var(--sabbia);color:var(--testo);
+body{font-family:'Schibsted Grotesk',system-ui,sans-serif;background:var(--sabbia);color:var(--testo);
 display:flex;align-items:center;justify-content:center;min-height:100vh;padding:24px;text-align:center;line-height:1.55}
-.box{max-width:440px;background:#fff;border:1px solid #e7dfd2;border-radius:20px;padding:34px 26px;box-shadow:0 12px 34px rgba(11,31,61,.07)}
+.box{max-width:440px;background:#fff;border:1px solid #CDD5CF;border-radius:4px;padding:34px 26px;}
 .cerchio{width:74px;height:74px;border-radius:50%;
 display:flex;align-items:center;justify-content:center;font-size:34px;margin:0 auto 20px}
-h1{font-size:26px;font-family:'Fredoka';font-weight:600;margin-bottom:12px;color:var(--notte)}
+h1{font-size:26px;font-family:'Schibsted Grotesk';font-weight:600;margin-bottom:12px;color:var(--notte)}
 p{color:var(--grigio);font-size:15.5px;margin-bottom:10px}
 .btn{display:inline-block;margin-top:20px;background:var(--corallo);color:#fff;
-padding:16px 30px;border-radius:13px;font-weight:700;text-decoration:none;font-size:15.5px}
+padding:16px 30px;border-radius:4px;font-weight:700;text-decoration:none;font-size:15.5px}
 .marchio{margin-top:28px;display:inline-block;}
 .attesa{color:var(--grigio)}
 </style>
@@ -46,11 +46,11 @@ function mostra(icona, titolo, testo, colore){
     '<h1>' + titolo + '</h1>' +
     '<p>' + testo + '</p>' +
     '<a class="btn" href="index.html">Torna al negozio</a>' +
-    '<div><span class="marchio"><img src="img/logo.svg" alt="Comodea" style="height:48px;width:auto;display:block"></span></div>';
+    '<div><span class="marchio"><span style="font-weight:700;font-size:25px;letter-spacing:-.045em;color:#16352B">Comodea</span></span></div>';
 }
 
 if(!clientSecret){
-  mostra('🛒', 'Nessun ordine da mostrare', 'Sembra che tu sia arrivato qui per sbaglio.', '#FFC857');
+  mostra('0', 'Nessun ordine da mostrare', 'Sembra che tu sia arrivato qui per sbaglio.', '#EEF1EE');
 } else {
   stripe.retrievePaymentIntent(clientSecret).then(({ paymentIntent }) => {
     switch(paymentIntent && paymentIntent.status){
@@ -71,7 +71,7 @@ if(!clientSecret){
         }).catch(() => {});
         break;
       case 'processing':
-        mostra('⏳', 'Pagamento in elaborazione',
+        mostra('…', 'Pagamento in elaborazione',
           'La tua banca sta confermando la transazione. Ti scriviamo appena è tutto a posto.',
           '#fff6dc');
         break;
