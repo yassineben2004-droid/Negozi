@@ -1,0 +1,45 @@
+{
+  "slug": "comodea",
+  "nome": "Comodea",
+  "dominio": "",
+  "prefisso": "CO",
+  "accento": "#1F4A3D",
+  "sconti": {
+    "2": 15
+  },
+  "unita_plurale": "sedie",
+  "nav": "La sedia",
+  "prodotto_breve": "Sedia Comodea",
+  "emoji": "🪑",
+  "ordine": [
+    "sedia"
+  ],
+  "prodotti": {
+    "sedia": {
+      "nome": "Sedia Comodea",
+      "breve": "Sedia Comodea",
+      "pagina": "sedia-con-ruote.html",
+      "prezzo": 6990,
+      "emoji": "🪑",
+      "accento": "#1F4A3D",
+      "unita": [
+        "sedia",
+        "sedie"
+      ],
+      "sotto": [
+        "Per casa tua",
+        "Una per te, una per tua mamma"
+      ],
+      "foto": [
+        "img/sedia-1.jpg",
+        "img/forno.jpg",
+        "img/ante.jpg",
+        "img/nonna.jpg",
+        "img/sedia-2.jpg",
+        "img/corridoio.jpg",
+        "img/scivola.jpg"
+      ],
+      "opzioni": []
+    }
+  }
+}
