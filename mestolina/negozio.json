@@ -1,0 +1,71 @@
+{
+  "slug": "mestolina",
+  "nome": "Mestolina",
+  "dominio": "",
+  "prefisso": "ME",
+  "accento": "#D22F20",
+  "sconti": {
+    "2": 20,
+    "3": 25
+  },
+  "unita_plurale": "pezzi",
+  "nav": "I prodotti",
+  "prodotto_breve": "Cucina furba",
+  "emoji": "🥄",
+  "ordine": [
+    "teglia",
+    "forbici"
+  ],
+  "prodotti": {
+    "teglia": {
+      "nome": "Teglia Pieghevole",
+      "breve": "Teglia Pieghevole",
+      "pagina": "teglia-pieghevole.html",
+      "prezzo": 2490,
+      "emoji": "🍗",
+      "accento": "#D22F20",
+      "unita": [
+        "teglia",
+        "teglie"
+      ],
+      "sotto": [
+        "Per l'arrosto della domenica",
+        "Una per l'arrosto, una per i biscotti",
+        "Due per te, una da regalare"
+      ],
+      "foto": [
+        "img/teglia-1.jpg",
+        "img/teglia-2.jpg",
+        "img/teglia-3.jpg",
+        "img/teglia-4.jpg",
+        "img/teglia-5.jpg"
+      ],
+      "opzioni": []
+    },
+    "forbici": {
+      "nome": "Forbici Tritella, kit da 2",
+      "breve": "Forbici Tritella, kit da 2",
+      "pagina": "forbici-tritella.html",
+      "prezzo": 2990,
+      "emoji": "🌿",
+      "accento": "#3E7D2B",
+      "unita": [
+        "kit",
+        "kit"
+      ],
+      "sotto": [
+        "2 forbici, 2 custodie, 2 pettini",
+        "Un kit per te, uno da regalare",
+        "Per te, la mamma e la suocera"
+      ],
+      "foto": [
+        "img/forbici-1.jpg",
+        "img/forbici-2.jpg",
+        "img/forbici-3.jpg",
+        "img/forbici-4.jpg",
+        "img/forbici-5.jpg"
+      ],
+      "opzioni": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "mestolina",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mestolina - utensili da cucina, store Italia con checkout Stripe integrato",
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "stripe": "^17.0.0"
+  }
+}

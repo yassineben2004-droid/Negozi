@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mestolina | Cucina furba</title>
+<meta name="description" content="Utensili furbi per chi cucina tutti i giorni: la teglia che si piega e sta in un cassetto, le forbici a cinque lame per le erbe. Spedizione gratuita in Italia.">
+<meta name="theme-color" content="#FFF4E0">
+<link rel="canonical" href="https://mestolina-store.vercel.app/">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mestolina">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://mestolina-store.vercel.app/">
+<meta property="og:title" content="Mestolina | Cucina furba">
+<meta property="og:description" content="Utensili furbi per chi cucina tutti i giorni: la teglia che si piega e sta in un cassetto, le forbici a cinque lame per le erbe. Spedizione gratuita in Italia.">
+<meta property="og:image" content="https://mestolina-store.vercel.app/img/teglia-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/shrikhand-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+<script src="meta.js"></script>
+<script>function pmManca(i){if(!i||i.dataset.m)return;i.dataset.m=1;i.style.display='none';var d=document.createElement('div');d.className='manca';d.textContent=i.getAttribute('src')||'';i.parentNode.appendChild(d);}</script>
+</head>
+<body>
+<div class="topbar">Spedizione gratuita in tutta Italia</div>
+<header><div class="wrap testa-in"><a class="logo" href="index.html" aria-label="Mestolina, torna alla home"><img src="img/logo.png" alt="Mestolina, cucina furba" width="620" height="180"></a><nav><a href="teglia-pieghevole.html">Teglia</a><a href="forbici-tritella.html">Forbici</a><a href="contact.html">Contatti</a></nav></div></header>
+<main>
+<section class="apre">
+  <div class="wrap">
+    <div>
+      <h1>Meno piatti, più cena</h1>
+      <p>Utensili furbi per chi cucina tutti i giorni e non ha voglia di lavare mezza cucina dopo.</p>
+      <a class="cta" href="#prodotti">Guarda cosa c'è</a>
+    </div>
+    <div class="duo">
+      <a href="teglia-pieghevole.html"><img src="img/teglia-1.jpg" width="720" height="900" alt="Pollo arrosto con patate nella Teglia Pieghevole rossa" fetchpriority="high"></a>
+      <a href="forbici-tritella.html"><video src="img/forbici.mp4" poster="img/forbici-poster.jpg" autoplay muted loop playsinline aria-label="Forbici Tritella che tagliano radicchio sull'insalata"></video></a>
+    </div>
+  </div>
+</section>
+
+<section class="prodotti" id="prodotti">
+  <div class="wrap">
+    <h2>I furbi di casa</h2>
+    <div class="carte">
+      <a class="carta" href="teglia-pieghevole.html"><img src="img/teglia-3.jpg" alt="Teglia Pieghevole" loading="lazy" onerror="pmManca(this)"><div class="txt"><h3>Teglia Pieghevole</h3><p>Piatta è un tappetino. Chiudi i quattro angoli e ha i bordi.</p><div class="riga"><span class="prezzo">24,90 €</span><span class="cta gialla">Scopri</span></div></div></a>
+      <a class="carta" href="forbici-tritella.html"><img src="img/forbici-1.jpg" alt="Forbici Tritella, kit da 2" loading="lazy" onerror="pmManca(this)"><div class="txt"><h3>Forbici Tritella, kit da 2</h3><p>Cinque lame: prezzemolo ed erba cipollina finiscono dritti nel piatto.</p><div class="riga"><span class="prezzo">29,90 €</span><span class="cta gialla">Scopri</span></div></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="gioco">
+  <div class="wrap">
+    <div>
+      <h2>Prova a chiuderla tu</h2>
+      <p id="stato" aria-live="polite">Adesso è un tappetino. Tocca i quattro angoli e guarda cosa diventa.</p>
+      <p><a class="cta gialla" href="teglia-pieghevole.html">Vai alla teglia</a></p>
+    </div>
+    <div>
+      <div class="tavolo" id="tavolo">
+        <img src="img/gioco-piatta.jpg" alt="Tappetino da forno aperto, visto dall'alto" loading="lazy">
+        <img class="dopo" src="img/gioco-teglia.jpg" alt="" loading="lazy">
+        <button type="button" class="angolo" style="left:13.7%;top:13.4%" aria-label="Chiudi l'angolo 1">1</button>
+        <button type="button" class="angolo" style="left:86.6%;top:13.4%" aria-label="Chiudi l'angolo 2">2</button>
+        <button type="button" class="angolo" style="left:86.6%;top:85.3%" aria-label="Chiudi l'angolo 3">3</button>
+        <button type="button" class="angolo" style="left:13.7%;top:85.3%" aria-label="Chiudi l'angolo 4">4</button>
+      </div>
+      <button type="button" class="cta gialla" id="riapri" hidden style="margin-top:20px">Riaprila</button>
+    </div>
+  </div>
+</section>
+
+<section class="coppia">
+  <div class="wrap">
+    <div>
+      <h2>Insieme costano meno</h2>
+      <p>La teglia per il pollo, le forbici per il rosmarino da metterci sopra. Lo sconto si applica da solo nel carrello.</p>
+      <p>Vale su qualsiasi combinazione: 2 pezzi -20%, 3 o più -25%.</p>
+    </div>
+    <div class="conto">
+      <div><span>Teglia Pieghevole</span><span>24,90 €</span></div>
+      <div><span>Forbici Tritella, kit da 2</span><span>29,90 €</span></div>
+      <div class="sc"><span>Sconto -20%</span><span>− 10,96 €</span></div>
+      <div><span>Spedizione</span><span>Gratis</span></div>
+      <div class="tot"><span>Totale</span><span>43,84 €</span></div>
+      <button class="cta" id="tutto" type="button">Prendili insieme</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<section class="domande">
+  <div class="wrap">
+    <h2>Domande frequenti</h2>
+    <details><summary>Come funzionano gli sconti?</summary><p>Con 2 pezzi hai -20%, con 3 o più -25% su tutto, anche mischiando teglia e forbici. Si applica da solo, senza codici.</p></details>
+    <details><summary>Quanto ci vorrà per il mio pacco?</summary><p>Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi. Sono tempi indicativi. Appena parte ricevi il codice di tracciamento via email.</p></details>
+    <details><summary>Resi e rimborsi</summary><p>Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato il prodotto. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.</p></details>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="terms.html">Termini di vendita</a>
+    <a href="privacy.html">Privacy e cookie</a>
+    <a href="shipping.html">Spedizioni e resi</a>
+    <a href="contact.html">Contatti</a>
+    <div class="ragione">Mestolina, mestolina@yassocorporation.site<br>Prezzi in euro, IVA inclusa.</div>
+    <div class="pagamenti"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Google Pay</span></div>
+  </div>
+</footer>
+<script src="catalogo.js"></script>
+<script src="carrello.js"></script>
+<script src="angoli.js"></script>
+<script>document.getElementById('tutto').onclick = function () { Carrello.aggiungi(CATALOGO.visibili.map(function (p) { return { p: p }; })); Carrello.apri(); };</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="https://pijamamania.it/ct.js" data-store="mestolina"></script>
+</body>
+</html>
