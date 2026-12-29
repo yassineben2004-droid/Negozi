@@ -56,6 +56,7 @@ async function inviaCapi(pi, req, body){
 
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g,
   c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]));
+const OMAGGIO = require('../catalogo.js').omaggio;   // ricettario PDF
 const euro = require('../catalogo.js').fmt;   // 69,90 €
 
 function mailCliente({ numero, nome, prodotto, variante, qta, totale, indirizzo, articoli }){
@@ -80,6 +81,7 @@ function mailCliente({ numero, nome, prodotto, variante, qta, totale, indirizzo,
         ${riga('Spedizione', 'Gratuita')}
         ${riga('<b style="color:#0b1b33">Totale pagato</b>', '<b>' + esc(totale) + '</b>')}
       </table>
+      ${OMAGGIO ? `<div style="margin:20px 0 0;background:#FFF4E0;border-radius:12px;padding:16px;text-align:center"><p style="margin:0 0 12px;font-size:15px;color:#4A1712"><b>${esc(OMAGGIO.nome)}</b>, il tuo omaggio: 10 ricette in PDF.</p><a href="${SITO}/${OMAGGIO.file}" style="display:inline-block;background:#D22F20;color:#ffffff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:10px">Scarica il ricettario</a></div>` : ''}
       <p style="margin:20px 0 4px;font-size:13px;color:#5b6b82;font-weight:700;letter-spacing:.5px">SPEDIZIONE A</p>
       <p style="margin:0;font-size:14.5px;color:#0b1b33;line-height:1.5">${indirizzo.map(esc).join('<br>')}</p>
       <p style="margin:24px 0 0;font-size:13.5px;color:#5b6b82;line-height:1.5">
@@ -101,7 +103,7 @@ Totale pagato: ${totale}
 Spedizione a:
 ${indirizzo.join('\n')}
 
-Appena il pacco parte ti mandiamo il numero di tracciamento.
+${OMAGGIO ? 'Il tuo ricettario omaggio: ' + SITO + '/' + OMAGGIO.file + '\n\n' : ''}Appena il pacco parte ti mandiamo il numero di tracciamento.
 Domande? Rispondi pure a questa email.
 
 Mestolina`;

@@ -17,6 +17,9 @@ const CATALOGO = {
   sconti: { 2: 20, 3: 25 },        // 2 pezzi -20%, 3 o più -25% (vale anche mischiando i prodotti)
   maxPezzi: 10,                     // massimo pezzi per ordine
 
+  // omaggio digitale incluso in ogni ordine (carrello, checkout, email e pagina di conferma)
+  omaggio: { nome: 'Il ricettario furbo', sotto: 'PDF, 10 ricette. Arriva subito dopo l\'ordine', file: 'omaggio/ricettario-mestolina.pdf', foto: 'img/ricettario.jpg' },
+
   ordine: ["teglia", "forbici"],
 
   prodotti: {

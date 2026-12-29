@@ -40,11 +40,12 @@ const stripe = Stripe(STRIPE_PUBLIC_KEY);
 const clientSecret = new URLSearchParams(location.search).get('payment_intent_client_secret');
 const box = document.getElementById('box');
 
-function mostra(icona, titolo, testo, colore){
+function mostra(icona, titolo, testo, colore, omaggio){
   box.innerHTML =
     '<div class="cerchio" style="background:' + colore + '">' + icona + '</div>' +
     '<h1>' + titolo + '</h1>' +
     '<p>' + testo + '</p>' +
+    (omaggio && CATALOGO.omaggio ? '<p style="margin-top:14px"><a class="btn" href="' + CATALOGO.omaggio.file + '" target="_blank" rel="noopener">Scarica il ricettario omaggio</a></p>' : '') +
     '<a class="btn" href="index.html">Torna al negozio</a>' +
     '<div><span class="marchio"><img src="img/logo.png" alt="Mestolina" style="height:54px;width:auto;display:block"></span></div>';
 }
@@ -62,7 +63,7 @@ if(!clientSecret){
         const cookie = n => (document.cookie.match('(^|; )' + n + '=([^;]*)') || [])[2] || '';
         mostra('✓', 'Ordine confermato!',
           'Grazie, abbiamo ricevuto il pagamento. Ti stiamo mandando l\'email di conferma e riceverai il numero di tracciamento appena il pacco parte.',
-          '#e6f6ee');
+          '#e6f6ee', true);
         // send the confirmation email (the server checks with Stripe that the payment is real)
         fetch('/api/conferma-ordine', {
           method:'POST',

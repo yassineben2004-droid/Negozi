@@ -134,7 +134,7 @@ function disegna() {
       <div class="pr">${fmt(r.prezzo)}</div>
       <button type="button" class="via" data-via="${i}" aria-label="Rimuovi">×</button>
     </div>`;
-  }).join('') + suggerimenti(a.map(x => x.p));
+  }).join('') + (C.omaggio ? `<div class="cart-riga"><div class="mini"><img src="${C.omaggio.foto}" alt=""></div><div class="cosa"><div class="nm">${C.omaggio.nome}</div><div class="dt">${C.omaggio.sotto}</div></div><div class="pr">Omaggio</div></div>` : '') + suggerimenti(a.map(x => x.p));
   piede.innerHTML = `
     <div class="cart-t"><span>Subtotale</span><span>${fmt(tot.pieno)}</span></div>
     ${tot.sconto ? `<div class="cart-t sc"><span>Sconto bundle -${tot.pct}%</span><span>− ${fmt(tot.sconto)}</span></div>` : ''}

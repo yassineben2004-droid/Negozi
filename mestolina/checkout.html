@@ -227,7 +227,7 @@ async function avvia(){
       <div><div class="nome">${esc(r.nome)}</div><div class="var">${esc(r.dettagli)}</div></div>
       <div class="pr">${usd(r.prezzo)}</div>
     </div>`;
-  }).join('');
+  }).join('') + (CATALOGO.omaggio ? `<div class="riga-prod"><div class="mini"><img src="${CATALOGO.omaggio.foto}" alt=""></div><div><div class="nome">${CATALOGO.omaggio.nome}</div><div class="var">${CATALOGO.omaggio.sotto}</div></div><div class="pr">Omaggio</div></div>` : '');
   document.getElementById('modifica').onclick = e => { e.preventDefault(); Carrello.apri(); };
   window.addEventListener('as-cart', () => location.reload());   // if the cart changes, recompute everything
   document.getElementById('subtotale').textContent = usd(pieno);

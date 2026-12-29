@@ -64,6 +64,7 @@ const T = {
 const FAQ_COMUNI = [
   ['Come funzionano gli sconti?', `Con 2 pezzi hai -${S2}%, con 3 o più -${S3}% su tutto, anche mischiando teglia e forbici. Si applica da solo, senza codici.`],
   ['Quanto ci vorrà per il mio pacco?', "Prepariamo l'ordine in 1-2 giorni lavorativi, poi il pacco arriva in genere in 7-12 giorni lavorativi. Sono tempi indicativi. Appena parte ricevi il codice di tracciamento via email."],
+  ['Come ricevo il ricettario?', 'È un PDF di 14 pagine incluso in ogni ordine. Lo scarichi dalla pagina di conferma e trovi il link anche nell\'email. Non arriva stampato.'],
   ['Resi e rimborsi', 'Puoi restituire il tuo ordine entro 14 giorni dalla consegna. Le spese di restituzione sono a carico tuo e il rimborso arriva dopo che abbiamo ricevuto e controllato il prodotto. Tutti i dettagli in <a href="shipping.html#returns">Spedizioni e resi</a>.']
 ];
 
@@ -92,6 +93,7 @@ const domande = l => l.map(([q, a]) => `    <details><summary>${q}</summary><p>$
 const media = (src, pos, alt) => /\.mp4$/.test(src)
   ? `<video src="${src}" poster="${src.replace('.mp4', '-poster.jpg')}" style="object-position:${pos}" autoplay muted loop playsinline preload="metadata" aria-label="${esc(alt)}"></video>`
   : `<img src="${src}" style="object-position:${pos}" alt="${esc(alt)}" loading="lazy" onerror="pmManca(this)">`;
+const OMAGGIO = C.omaggio ? `<div class="dono"><img src="${C.omaggio.foto}" alt="Copertina del ricettario" width="360" height="510"><div><b>${C.omaggio.nome}, in omaggio</b>10 ricette in PDF per la teglia e per le forbici. Lo scarichi appena ordini.</div></div>` : '';
 const testi = id => Object.assign({}, T[id], MOD[id] || {});
 
 function head({ titolo, meta, url, tipo, prezzo, foto }) {
@@ -146,6 +148,7 @@ ${HEADER}
       <ul class="punti">
         ${t.chips.map(c => `<li>${c}</li>`).join('\n        ')}
       </ul>
+      ${OMAGGIO}
       <div class="etichetta">Scegli quanti</div>
       <div class="offerte" id="offerte"></div>
       <div id="pezzi"></div>
@@ -153,7 +156,7 @@ ${HEADER}
       ${PAGA}
       <div class="info-acc">
         <details><summary>Spedizione gratuita e tracciata</summary><p>${FAQ_COMUNI[1][1]}</p></details>
-        <details><summary>Reso entro 14 giorni</summary><p>${FAQ_COMUNI[2][1]}</p></details>
+        <details><summary>Reso entro 14 giorni</summary><p>${FAQ_COMUNI.at(-1)[1]}</p></details>
       </div>
     </div>
   </section>
@@ -260,6 +263,7 @@ ${A.map(([x, y], i) => `        <button type="button" class="angolo" style="left
     <div class="conto">
 ${conto.righe.map(r => `      <div><span>${esc(r.breve)}</span><span>${fmt(r.prezzo)}</span></div>`).join('\n')}
       <div class="sc"><span>Sconto -${conto.pct}%</span><span>− ${fmt(conto.sconto)}</span></div>
+      <div><span>${C.omaggio.nome} (PDF)</span><span>Omaggio</span></div>
       <div><span>Spedizione</span><span>Gratis</span></div>
       <div class="tot"><span>Totale</span><span>${fmt(conto.importo)}</span></div>
       <button class="cta" id="tutto" type="button">Prendili insieme</button>

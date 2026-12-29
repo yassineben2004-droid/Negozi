@@ -4,6 +4,7 @@ Brand di cucina multi-prodotto. Primi due prodotti: Teglia Pieghevole (24,90 €
 - Prezzi e foto: `catalogo.js`. Testi: `strumenti/genera-pagine.js`. Poi `node strumenti/genera-pagine.js`.
 - `angoli.js` è il gioco dei quattro angoli in home.
 - Ordini `ME-xxxxxxxx`, pagamenti con `metadata.negozio = 'mestolina'` nella Centrale.
+- Omaggio: `omaggio/ricettario-mestolina.pdf`, dati in `catalogo.js` (omaggio).
 - Nuovo prodotto: voce in `catalogo.js` + `negozio.json`, testi in `T` dentro genera-pagine.js, foto in `img/`.
 
 ## Da confermare col fornitore al primo ordine
@@ -14,5 +15,4 @@ Brand di cucina multi-prodotto. Primi due prodotti: Teglia Pieghevole (24,90 €
 ## Da fare
 - [ ] Nome e dati del venditore (e partita IVA) in terms.html, privacy.html e contact.html
 - [ ] Dominio: negozio.json, SITO in genera-pagine.js e api/conferma-ordine.js
-- [ ] Ricettario PDF: collegarlo allo store, poi rimettere la foto kit col tablet
 - [ ] Ordine di prova
