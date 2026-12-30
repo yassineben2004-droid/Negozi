@@ -36,9 +36,9 @@ const CATALOGO = {
       "opzioni": []
     },
     "forbici": {
-      "nome": "Forbici Tritella, kit da 2",
-      "breve": "Forbici Tritella, kit da 2",
-      "pagina": "forbici-tritella.html",
+      "nome": "Forbici a 5 lame, kit da 2",
+      "breve": "Forbici a 5 lame, kit da 2",
+      "pagina": "forbici-5-lame.html",
       "prezzo": 2990,
       "emoji": "🌿",
       "accento": "#3E7D2B",

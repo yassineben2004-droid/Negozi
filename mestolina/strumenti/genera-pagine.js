@@ -41,7 +41,7 @@ const T = {
     ]
   },
   forbici: {
-    titolo: 'Forbici Tritella a 5 lame per erbe aromatiche, kit da 2 | Mestolina',
+    titolo: 'Forbici a 5 lame per erbe aromatiche, kit da 2 | Mestolina',
     meta: 'Cinque lame, un taglio: prezzemolo, erba cipollina e cipollotto direttamente nel piatto. Kit con 2 forbici, 2 custodie e 2 pettini. Spedizione gratuita in Italia.',
     breve: 'Cinque lame: prezzemolo ed erba cipollina finiscono dritti nel piatto.',
     sub: 'Cinque lame al posto di una. Prendi il mazzetto, tagli sopra il piatto e il prezzemolo è già dove serve. Niente tagliere, niente mezzaluna. Nel kit ce ne sono due.',
@@ -221,7 +221,7 @@ ${HEADER}
     </div>
     <div class="duo">
       <a href="${C.prodotti.teglia.pagina}"><img src="img/teglia-1.jpg" width="720" height="900" alt="Pollo arrosto con patate nella Teglia Pieghevole rossa" fetchpriority="high"></a>
-      <a href="${C.prodotti.forbici.pagina}"><video src="img/forbici.mp4" poster="img/forbici-poster.jpg" autoplay muted loop playsinline aria-label="Forbici Tritella che tagliano radicchio sull'insalata"></video></a>
+      <a href="${C.prodotti.forbici.pagina}"><video src="img/forbici.mp4" poster="img/forbici-poster.jpg" autoplay muted loop playsinline aria-label="Forbici a 5 lame che tagliano radicchio sull'insalata"></video></a>
     </div>
   </div>
 </section>

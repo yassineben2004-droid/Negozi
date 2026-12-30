@@ -1,5 +1,5 @@
 # Mestolina, cucina furba
-Brand di cucina multi-prodotto. Primi due prodotti: Teglia Pieghevole (24,90 €) e Forbici Tritella, kit da 2 (29,90 €).
+Brand di cucina multi-prodotto. Primi due prodotti: Teglia Pieghevole (24,90 €) e Forbici a 5 lame, kit da 2 (29,90 €).
 
 - Prezzi e foto: `catalogo.js`. Testi: `strumenti/genera-pagine.js`. Poi `node strumenti/genera-pagine.js`.
 - `angoli.js` è il gioco dei quattro angoli in home.
