@@ -54,7 +54,7 @@ const FAQ_COMUNI = [
    ============================================================ */
 const PM_MANCA = `<script>function pmManca(i){if(!i||i.dataset.m)return;i.dataset.m=1;i.style.display='none';var d=document.createElement('div');d.className='manca';d.textContent=i.getAttribute('src')||'';i.parentNode.appendChild(d);}</script>`;
 const TOPBAR = `<div class="topbar">Spedizione gratuita in tutta Italia</div>`;
-const HEADER = `<header><div class="wrap testa-in"><a class="logo" href="index.html" aria-label="Trucchina, torna alla home"><img src="img/logo.png" alt="Trucchina, cucina furba" width="620" height="180"></a><nav><a href="timbro-eyeliner.html">Il timbro</a><a href="contact.html">Contatti</a></nav></div></header>`;
+const HEADER = `<header><div class="wrap testa-in"><a class="logo" href="index.html" aria-label="Trucchina, torna alla home"><img src="img/logo.png" alt="Trucchina" width="760" height="140"></a><nav><a href="timbro-eyeliner.html">Il timbro</a><a href="contact.html">Contatti</a></nav></div></header>`;
 const PAGA = `<div class="pagamenti"><span>Visa</span><span>Mastercard</span><span>Amex</span><span>Apple Pay</span><span>Google Pay</span></div>`;
 const FOOTER = `<footer>
   <div class="wrap">
