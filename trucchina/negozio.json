@@ -1,0 +1,60 @@
+{
+  "slug": "trucchina",
+  "nome": "Trucchina",
+  "dominio": "",
+  "prefisso": "TR",
+  "accento": "#E4123B",
+  "sconti": {
+    "2": 20,
+    "3": 25
+  },
+  "unita_plurale": "timbri",
+  "nav": "Il timbro",
+  "prodotto_breve": "Timbro eyeliner",
+  "emoji": "🖤",
+  "ordine": [
+    "timbro"
+  ],
+  "prodotti": {
+    "timbro": {
+      "nome": "Timbro Eyeliner",
+      "breve": "Timbro Eyeliner",
+      "pagina": "timbro-eyeliner.html",
+      "prezzo": 1990,
+      "emoji": "🖤",
+      "accento": "#E4123B",
+      "unita": [
+        "timbro",
+        "timbri"
+      ],
+      "sotto": [
+        "Due punte, occhio destro e sinistro",
+        "Uno per te, uno per la tua amica",
+        "Casa, borsa e uno da regalare"
+      ],
+      "foto": [
+        "img/timbro-1.jpg",
+        "img/timbro-2.jpg",
+        "img/timbro-3.jpg",
+        "img/timbro-4.jpg"
+      ],
+      "opzioni": [
+        {
+          "id": "colore",
+          "nome": "Colore",
+          "predef": "nero",
+          "valori": [
+            {
+              "id": "nero",
+              "nome": "Nero"
+            },
+            {
+              "id": "marrone",
+              "nome": "Marrone"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

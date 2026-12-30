@@ -1,0 +1,10 @@
+{
+  "name": "trucchina",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Trucchina - timbro eyeliner, store Italia con checkout Stripe integrato",
+  "dependencies": {
+    "nodemailer": "^6.9.0",
+    "stripe": "^17.0.0"
+  }
+}
